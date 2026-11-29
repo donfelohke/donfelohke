@@ -1,4 +1,4 @@
-# Felix Lwova · Don Feloh
+# F3L0H 🇰🇪
 
 **@donfelohke · #HisGenjeness**  
 Founder · CTO · Loctician · Creative Technologist  
@@ -25,8 +25,6 @@ I build and document independent work across natural loc care, GNU/Linux systems
 **WARENA** is recorded in the current founder-approved recursive form as **Warena Architecture Re Network/ed Artefact**. Its authored English interpretation is **THE POWERFUL**; associated Sheng fire/heat/energy resonance is contextual wordplay, not a verified literal translation. Its public principle is **Freedom Is a System**.
 
 **FELOH Corpus** is the shared source of record for identity, governance, evidence, provenance and cross-project navigation. It is not another practice domain.
-
-**FELOH generates. NAKEBUSEN grounds. IKAI reflects. WARENA enables. GENJE embodies.**
 
 ## Public identity
 
