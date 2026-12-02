@@ -4,7 +4,9 @@
 Founder · CTO · Loctician · Creative Technologist  
 Kenya
 
-My work connects craft, computing and creative expression. NAKEBUSEN is my loc-care practice; WARENA is my libre-first systems practice; GENJE ZA WARENA is my sound, code and movement practice. IKAI is reflective-computing research. I document the decisions, evidence and limits behind each.
+My work connects craft, computing and creative expression. NAKEBUSEN is the commercial beauty and loc-care practice; WARENA is the libre-first systems-engineering practice; IKAI investigates their intersection through reflective-computing R&D; GENJE ZA WARENA is the sound, code, movement and performance practice. I document the decisions, evidence and limits behind each.
+
+**NAKEBUSEN is the enterprise. WARENA builds capability. IKAI investigates the intersection. GENJE creates and embodies.**
 
 **[Public home](https://donfelohke.github.io/) · [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) · [WARENA](https://github.com/donfelohke/WARENA) · [FELOH Corpus](https://github.com/donfelohke/feloh-corpus)**
 
@@ -20,7 +22,7 @@ My work connects craft, computing and creative expression. NAKEBUSEN is my loc-c
 
 **FELOH** is the founder, author and creative/technical decision-maker. The pillar mapping does not displace human authorship.
 
-**IKAI · MIRROR** is reflective-computing research. The name is recorded using the founder-provided Turkana naming context: a female name meaning **“home”**; independent linguistic and community validation remains a research question. Its guiding principle is **a mirror, not a judge**.
+**IKAI · INTEGRATION / MIRROR** investigates the founder-directed proposition **IKAI = NAKEBUSEN + WARENA**: Beauty and embodied-care context integrated with systems engineering through reflective-computing R&D. It remains research / work in progress, not a released product or separate transaction domain. The name is recorded using the founder-provided Turkana naming context: a female name meaning **“home”**; independent linguistic and community validation remains a research question. Its guiding principle is **a mirror, not a judge**.
 
 **WARENA** is recorded in the current founder-approved recursive form as **Warena Architecture Re Network/ed Artefact**. Its authored English interpretation is **THE POWERFUL**; associated Sheng fire/heat/energy resonance is contextual wordplay, not a verified literal translation. Its public principle is **Freedom Is a System**.
 
@@ -106,3 +108,14 @@ The ecosystem's binding software-freedom baseline is recorded in the [FELOH Corp
 ## Beauty × Movement ecosystem architecture · 2 December 2026
 
 - [Canonical Beauty × Movement — Ecosystem Architecture](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md) — shared domain matrix, practice responsibilities, research and business boundaries, content/events, governance and R&D roadmap.
+
+
+## Beauty × Movement
+
+**WARENA MOVEMENT** is the developing science, technology and operational-systems programme for movement and performance: motion data, sensing, capture, interfaces, timing and production infrastructure.
+
+**GENJE ZA WARENA** retains the cultural and expressive practice: Genge-rooted sound, E-Genge, livecoding, music, dance, choreography, performance and creative production.
+
+The distinction matters: WARENA engineers and enables movement systems; GENJE creates and embodies movement and culture. This is a programme and R&D map, not a claim that every listed activity is already a launched service or event.
+
+See the [canonical Beauty × Movement architecture](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md).
