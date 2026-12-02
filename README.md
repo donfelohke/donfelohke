@@ -17,7 +17,7 @@ My work connects craft, computing and creative expression. NAKEBUSEN is the comm
 | Pillar | Practice | What it means |
 |---|---|---|
 | **GRACE** | **NAKEBUSEN · ROOT** | Beauty, heritage, natural loc care, craft, dignity and grounded enterprise |
-| **GRIT** | **WARENA · CAPABILITY** | Libre-first systems engineering, GNU/Linux, infrastructure, reproducibility and technical freedom |
+| **GRIT** | **WARENA · CAPABILITY** | Libre-first systems engineering, GNU/Linux, infrastructure, reproducibility, technical freedom and the developing WARENA MOVEMENT programme |
 | **GLORY** | **GENJE / GENJENESS · EXPRESSION** | Creative greatness through Genge-rooted sound, livecoding, music, movement, choreography and authored expression |
 
 **FELOH** is the founder, author and creative/technical decision-maker. The pillar mapping does not displace human authorship.
@@ -35,7 +35,7 @@ My work connects craft, computing and creative expression. NAKEBUSEN is the comm
 **BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.**  
 **@donfelohke · #HisGenjeness**
 
-**ONLY NAKEBUSEN TRANSACTS.** NAKEBUSEN is the primary enterprise and sole current transaction interface. WARENA provides technical capability; IKAI remains research / work in progress; GENJE is creative practice. They are not separate booking or checkout interfaces.
+**ONLY NAKEBUSEN TRANSACTS.** NAKEBUSEN is the primary enterprise and sole current transaction interface. WARENA provides technical capability, including the developing WARENA MOVEMENT programme; IKAI is integration R&D / WIP; GENJE is independent creative practice. They are not separate booking or checkout interfaces.
 
 ## Featured repositories
 
@@ -45,7 +45,7 @@ The intended public discovery order is also the pinned-repository order.
 2. **[NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN)** — natural loc care, business operations and approved service information.
 3. **[WARENA](https://github.com/donfelohke/WARENA)** — systems architecture, engineering research and reproducibility.
 4. **[FELOH Corpus](https://github.com/donfelohke/feloh-corpus)** — shared identity, governance, evidence and provenance.
-5. **[IKAI](https://github.com/donfelohke/Ikai)** — reflective-computing and mirror-system research.
+5. **[IKAI](https://github.com/donfelohke/Ikai)** — NAKEBUSEN + WARENA integration R&D through reflective computing.
 6. **[GENJE](https://github.com/donfelohke/Genje)** — music, movement, livecoding and embodied creative practice.
 
 Supporting repositories:
