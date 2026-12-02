@@ -4,7 +4,7 @@
 Founder · CTO · Loctician · Creative Technologist  
 Kenya
 
-I build and document independent work across natural loc care, GNU/Linux systems engineering, reflective computing, music, movement and creative technology.
+My work connects craft, computing and creative expression. NAKEBUSEN is my loc-care practice; WARENA is my libre-first systems practice; GENJE ZA WARENA is my sound, code and movement practice. IKAI is reflective-computing research. I document the decisions, evidence and limits behind each.
 
 **[Public home](https://donfelohke.github.io/) · [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) · [WARENA](https://github.com/donfelohke/WARENA) · [FELOH Corpus](https://github.com/donfelohke/feloh-corpus)**
 
