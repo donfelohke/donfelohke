@@ -18,7 +18,7 @@ I build and document independent work across natural loc care, GNU/Linux systems
 | **GRIT** | **WARENA · CAPABILITY** | Libre-first systems engineering, GNU/Linux, infrastructure, reproducibility and technical freedom |
 | **GLORY** | **GENJE / GENJENESS · EXPRESSION** | Creative greatness through Genge-rooted sound, livecoding, music, movement, choreography and authored expression |
 
-**FELOH** is the human author, founder and creative/technical decision-maker. The pillar mapping does not displace human authorship.
+**FELOH** is the founder, author and creative/technical decision-maker. The pillar mapping does not displace human authorship.
 
 **IKAI · MIRROR** is reflective-computing research. The name is recorded using the founder-provided Turkana naming context: a female name meaning **“home”**; independent linguistic and community validation remains a research question. Its guiding principle is **a mirror, not a judge**.
 
