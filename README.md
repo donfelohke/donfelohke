@@ -119,3 +119,7 @@ The ecosystem's binding software-freedom baseline is recorded in the [FELOH Corp
 The distinction matters: WARENA engineers and enables movement systems; GENJE creates and embodies movement and culture. This is a programme and R&D map, not a claim that every listed activity is already a launched service or event.
 
 See the [canonical Beauty × Movement architecture](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md).
+
+## Portfolio-wide quality and navigation
+
+Use the [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) for shared requirements covering navigation, design, copy, accessibility, working interactions, links, engagement, security and evidence-based release claims. This standard complements this repository's specialist README and documentation; it does not override the owning project's technical or commercial authority.
