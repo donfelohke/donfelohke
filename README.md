@@ -78,3 +78,7 @@ For loc-care enquiries, use the NAKEBUSEN website and its published contact rout
 - [Canonical identity record](FELOH-CANONICAL-IDENTITY-2026-11-27.md)
 - [Profile asset and credit guide](docs/PROFILE-ASSET-AND-CREDIT-GUIDE-2026-11-24.md)
 - [Project-specific quality and assurance review](docs/QUALITY-AND-ASSURANCE-2026-12-03.md)
+
+## Portfolio technology and tooling · 6 December 2026
+
+See the [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) for the cross-pursuit capability map, repository ownership, adoption gates and evidence rules. This profile repository remains an audience-facing identity and navigation surface, not a technical or commercial source of truth.
