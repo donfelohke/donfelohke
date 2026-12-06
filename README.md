@@ -78,3 +78,16 @@ For loc-care enquiries, use the NAKEBUSEN website and its published contact rout
 - [Canonical identity record](FELOH-CANONICAL-IDENTITY-2026-11-27.md)
 - [Profile asset and credit guide](docs/PROFILE-ASSET-AND-CREDIT-GUIDE-2026-11-24.md)
 - [Project-specific quality and assurance review](docs/QUALITY-AND-ASSURANCE-2026-12-03.md)
+
+
+## Documentation
+
+This repository is the public founder/profile entry, not the authority for specialist business, engineering or research claims. Use the [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) for shared identity, terminology, governance and cross-project navigation; use each specialist repository for its own operational and technical records.
+
+- [Profile documentation index](docs/README.md) — identity, ecosystem alignment, research navigation, asset credits and maintenance.
+- [Canonical identity record](FELOH-CANONICAL-IDENTITY-2026-11-27.md) — current authored identity and practice boundaries.
+- [Profile asset and credit guide](docs/PROFILE-ASSET-AND-CREDIT-GUIDE-2026-11-24.md) — image, attribution and reuse requirements.
+- [Profile quality and assurance review](docs/QUALITY-AND-ASSURANCE-2026-12-03.md) — profile copy, discovery, pins and maintenance.
+- [Portfolio-wide documentation and assurance standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared documentation, evidence, navigation and publication requirements.
+
+Account-level profile biography, pinned repositories, repository descriptions and topics are separate GitHub settings; this README does not claim those settings have been changed.
