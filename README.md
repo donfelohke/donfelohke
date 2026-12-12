@@ -40,6 +40,8 @@ Supporting repositories: [Gallery](https://github.com/donfelohke/Gallery) (asset
 
 ## Documentation and governance
 
+- [Profile documentation index](docs/README.md) — identity, ecosystem alignment, research navigation, asset credits and maintenance.
+
 - [Canonical identity record](FELOH-CANONICAL-IDENTITY-2026-11-27.md) — identity, terminology and cross-project boundaries.
 - [Profile asset and credit guide](docs/PROFILE-ASSET-AND-CREDIT-GUIDE-2026-11-24.md) — rights, attribution and image-use requirements.
 - [Project quality and assurance review](docs/QUALITY-AND-ASSURANCE-2026-12-03.md) — publication and evidence standards.
