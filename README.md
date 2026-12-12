@@ -20,7 +20,7 @@ I work across loc care, libre-first systems and creative expression. Each practi
 
 **FELOH** is the founder, author and creative/technical decision-maker. The three pillars describe practices; they do not replace human authorship.
 
-[IKAI](https://github.com/donfelohke/Ikai) investigates the founder-directed proposition **IKAI = NAKEBUSEN + WARENA** through reflective computing. It remains research / work in progress—not a released product, separate business or transaction interface.
+[IKAI](https://github.com/donfelohke/Ikai) investigates the founder-directed proposition **IKAI = NAKEBUSEN + WARENA** through reflective computing. Its guiding principle is **a mirror, not a judge**. It remains research / work in progress—not a released product, separate business or transaction interface.
 
 [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) is the shared source of record for identity, terminology, governance, evidence, provenance and cross-project navigation. It is not another practice domain.
 
@@ -36,6 +36,15 @@ I work across loc care, libre-first systems and creative expression. Each practi
 6. [IKAI](https://github.com/donfelohke/Ikai) — reflective-computing research.
 
 Supporting repositories: [Gallery](https://github.com/donfelohke/Gallery) (asset governance), [dwl-guile](https://github.com/donfelohke/dwl-guile) (Guile-configurable compositor), and [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) (GNU Guix Home integration).
+
+
+## Documentation and governance
+
+- [Canonical identity record](FELOH-CANONICAL-IDENTITY-2026-11-27.md) — identity, terminology and cross-project boundaries.
+- [Profile asset and credit guide](docs/PROFILE-ASSET-AND-CREDIT-GUIDE-2026-11-24.md) — rights, attribution and image-use requirements.
+- [Project quality and assurance review](docs/QUALITY-AND-ASSURANCE-2026-12-03.md) — publication and evidence standards.
+- [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — shared capability map and repository ownership.
+
 
 ## Working principles
 
