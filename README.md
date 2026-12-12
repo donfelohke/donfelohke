@@ -5,7 +5,7 @@ Founder · CTO · Loctician · Creative Technologist
 
 I work across loc care, libre-first systems and creative expression. Each practice has its own purpose, standards and source of record.
 
-**NAKEBUSEN · Powered by WARENA**  
+**NAKEBUSEN · WARENA POWERED**  
 **GRACE · GRIT · GLORY**  
 **GENJE ZA WARENA**  
 **BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.**
@@ -32,8 +32,8 @@ I work across loc care, libre-first systems and creative expression. Each practi
 2. [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — loc-care enterprise and operations.
 3. [WARENA](https://github.com/donfelohke/WARENA) — systems engineering and infrastructure.
 4. [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared knowledge and governance.
-5. [GENJE](https://github.com/donfelohke/Genje) — creative and embodied practice.
-6. [IKAI](https://github.com/donfelohke/Ikai) — reflective-computing research.
+5. [IKAI](https://github.com/donfelohke/Ikai) — reflective-computing research.
+6. [GENJE](https://github.com/donfelohke/Genje) — creative and embodied practice.
 
 Supporting repositories: [Gallery](https://github.com/donfelohke/Gallery) (asset governance), [dwl-guile](https://github.com/donfelohke/dwl-guile) (Guile-configurable compositor), and [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) (GNU Guix Home integration).
 
