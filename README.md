@@ -5,7 +5,7 @@ Founder · CTO · Loctician · Creative Technologist
 
 I work across loc care, libre-first systems and creative expression. Each practice has its own purpose, standards and source of record.
 
-**NAKEBUSEN · WARENA POWERED**  
+**NAKEBUSEN · Powered by WARENA**  
 **GRACE · GRIT · GLORY**  
 **GENJE ZA WARENA**  
 **BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.**
