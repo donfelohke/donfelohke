@@ -2,6 +2,10 @@
 
 **Purpose:** navigate the documentation that supports the public F3L0H / @donfelohke profile. This index is a navigation aid, not a replacement for the FELOH Corpus or specialist repositories.
 
+## Portfolio operations
+
+- [Portfolio-wide operating map and overhaul register](PORTFOLIO-OVERHAUL-2026-12-15.md) — ten-repository roles, public navigation, authority boundaries, current audit position, open work and portfolio quality gates.
+
 ## Identity and ecosystem
 
 - [Canonical identity record](../FELOH-CANONICAL-IDENTITY-2026-11-27.md) — authored identity, practice roles and current public presentation.
