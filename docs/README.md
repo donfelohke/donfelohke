@@ -2,6 +2,12 @@
 
 **Purpose:** navigate the documentation that supports the public F3L0H / @donfelohke profile. This index is a navigation aid, not a replacement for the FELOH Corpus or specialist repositories.
 
+## Portfolio operations
+
+- [Portfolio analysis and recommendations](PORTFOLIO-ANALYSIS-AND-RECOMMENDATIONS-2026-12-15.md) — repository-by-repository assessment, strategic conclusions, priorities, risks and decision register.
+- [Portfolio research and proposals](PORTFOLIO-RESEARCH-AND-PROPOSALS-2026-12-15.md) — ten-repository research, evidence-backed proposals, priorities, risks and decisions requested.\n- [Portfolio review and improvement plan](PORTFOLIO-REVIEW-2026-12-15.md) — findings, priorities, evidence boundaries and next actions.
+- [Portfolio-wide operating map and overhaul register](PORTFOLIO-OVERHAUL-2026-12-15.md) — ten-repository roles, public navigation, authority boundaries, current audit position, open work and portfolio quality gates.
+
 ## Identity and ecosystem
 
 - [Canonical identity record](../FELOH-CANONICAL-IDENTITY-2026-11-27.md) — authored identity, practice roles and current public presentation.

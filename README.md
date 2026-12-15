@@ -3,59 +3,79 @@
 **@donfelohke · #HisGenjeness**  
 Founder · CTO · Loctician · Creative Technologist
 
-I work across loc care, libre-first systems and creative expression. Each practice has its own purpose, standards and source of record.
+I build across **loc care, libre-first computing and creative expression**—with each practice retaining its own purpose, evidence and authority.
 
 **NAKEBUSEN · WARENA POWERED**  
 **GRACE · GRIT · GLORY**  
-**GENJE ZA WARENA**  
-**BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.**
+**GENJE ZA WARENA**
 
-## The practices
+## The work
 
-| Pillar | Practice | Focus |
-|---|---|---|
-| **GRACE** | [NAKEBUSEN · ROOT](https://github.com/donfelohke/NAKEBUSEN) | Loc care, beauty, heritage, craft, dignity and enterprise. |
-| **GRIT** | [WARENA · CAPABILITY](https://github.com/donfelohke/WARENA) | Libre-first systems engineering, GNU/Linux, infrastructure and digital sovereignty. |
-| **GLORY** | [GENJE / GENJENESS · EXPRESSION](https://github.com/donfelohke/Genje) | Genge-rooted sound, E-Genge, livecoding, music, movement and performance. |
+### GRACE — [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN)
+**Loc care · beauty · heritage · enterprise**
 
-**FELOH** is the founder, author and creative/technical decision-maker. The three pillars describe practices; they do not replace human authorship.
+A loc-care practice grounded in dignity, craft and considered service. Eldoret is the current operating base; Lodwar is part of the enterprise's origin and cultural provenance.
 
-[IKAI](https://github.com/donfelohke/Ikai) investigates the founder-directed proposition **IKAI = NAKEBUSEN + WARENA** through reflective computing. Its guiding principle is **a mirror, not a judge**. It remains research / work in progress—not a released product, separate business or transaction interface.
+[Explore services and operations →](https://github.com/donfelohke/NAKEBUSEN)
 
-[FELOH Corpus](https://github.com/donfelohke/feloh-corpus) is the shared source of record for identity, terminology, governance, evidence, provenance and cross-project navigation. It is not another practice domain.
+### GRIT — [WARENA](https://github.com/donfelohke/WARENA)
+**Systems engineering · GNU/Linux · infrastructure**
 
-**ONLY NAKEBUSEN TRANSACTS.** Commercial enquiries, service agreements and payments belong to NAKEBUSEN.
+Libre-first engineering research and development, with emphasis on local-first systems, reproducibility, interoperability and user control.
 
-## Explore
+[Explore engineering and research →](https://github.com/donfelohke/WARENA)
 
-1. [Public home](https://donfelohke.github.io/) — NAKEBUSEN-first public entry.
-2. [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — loc-care enterprise and operations.
-3. [WARENA](https://github.com/donfelohke/WARENA) — systems engineering and infrastructure.
+### GLORY — [GENJE](https://github.com/donfelohke/Genje)
+**Genge-rooted sound · code · movement · performance**
+
+A creative practice exploring sound, E-Genge, livecoding, choreography and embodied expression.
+
+[Explore creative practice →](https://github.com/donfelohke/Genje)
+
+## Research and shared foundations
+
+- **[IKAI](https://github.com/donfelohke/Ikai)** — reflective-computing research at the intersection of NAKEBUSEN and WARENA. **Research / work in progress**, not a released product. Guiding principle: *a mirror, not a judge*.
+- **[FELOH Corpus](https://github.com/donfelohke/feloh-corpus)** — shared governance, terminology, evidence, provenance and cross-project navigation. It connects specialist records; it does not replace them.
+- **[Gallery](https://github.com/donfelohke/Gallery)** — asset rights, consent, provenance and publication governance.
+
+**FELOH is the human founder, author and decision-maker.** The practices describe distinct work; they do not replace human authorship.
+
+## Engineering in the open
+
+Supporting repositories:
+
+- [dwl-guile](https://github.com/donfelohke/dwl-guile) — Guile-configurable dwl compositor work.
+- [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) — GNU Guix Home integration.
+
+Repository documentation distinguishes upstream work, local changes, research, implementation and validation. A research plan is not a shipped feature; a passing build is not runtime or deployment proof.
+
+## How I work
+
+- **Freedom:** libre-first, local-first and interoperable; avoid unnecessary lock-in.
+- **Craft:** reuse mature work, adapt carefully and credit upstream authors.
+- **Evidence:** identify sources, methods, revision, results and limitations.
+- **Authority:** keep business, engineering, research, creative work and asset governance in their proper homes.
+- **Human agency:** preserve consent, authorship, privacy and accountable decisions.
+
+**ONLY NAKEBUSEN TRANSACTS.** Commercial enquiries, service agreements and payments belong to NAKEBUSEN—not WARENA, IKAI, GENJE, Gallery or the Corpus.
+
+## Start here
+
+1. [Public website](https://donfelohke.github.io/) — NAKEBUSEN-first public entry.
+2. [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — loc-care enterprise.
+3. [WARENA](https://github.com/donfelohke/WARENA) — engineering practice.
 4. [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared knowledge and governance.
 5. [IKAI](https://github.com/donfelohke/Ikai) — reflective-computing research.
-6. [GENJE](https://github.com/donfelohke/Genje) — creative and embodied practice.
+6. [GENJE](https://github.com/donfelohke/Genje) — creative practice.
 
-Supporting repositories: [Gallery](https://github.com/donfelohke/Gallery) (asset governance), [dwl-guile](https://github.com/donfelohke/dwl-guile) (Guile-configurable compositor), and [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) (GNU Guix Home integration).
+## Portfolio documentation
 
-
-## Documentation and governance
-
-- [Profile documentation index](docs/README.md) — identity, ecosystem alignment, research navigation, asset credits and maintenance.
-
-- [Canonical identity record](FELOH-CANONICAL-IDENTITY-2026-11-27.md) — identity, terminology and cross-project boundaries.
-- [Profile asset and credit guide](docs/PROFILE-ASSET-AND-CREDIT-GUIDE-2026-11-24.md) — rights, attribution and image-use requirements.
-- [Project quality and assurance review](docs/QUALITY-AND-ASSURANCE-2026-12-03.md) — publication and evidence standards.
-- [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — shared capability map and repository ownership.
-
-
-## Working principles
-
-- Human authority, authorship, consent and responsibility.
-- Libre-first, local-first and interoperable systems.
-- Do not recreate wheels: reuse, adapt and credit mature work.
-- Evidence before claims; preserve sources, methods and limitations.
-- Distinguish concept, research, prototype, implementation, validation and deployment.
-- Respect contextual, historical, linguistic and cultural specificity.
+- [Portfolio review and improvement plan](docs/PORTFOLIO-REVIEW-2026-12-15.md) — findings, priorities, evidence boundaries and next actions.
+- [Portfolio operating map](docs/PORTFOLIO-OVERHAUL-2026-12-15.md) — ten-repository roles, authority boundaries and release gates.
+- [Documentation index](docs/README.md) — identity, ecosystem alignment, research navigation and maintenance.
+- [Canonical identity record](FELOH-CANONICAL-IDENTITY-2026-11-27.md).
+- [Profile asset and credit guide](docs/PROFILE-ASSET-AND-CREDIT-GUIDE-2026-11-24.md).
+- [Project quality and assurance review](docs/QUALITY-AND-ASSURANCE-2026-12-03.md).
 
 ## Connect
 
@@ -63,9 +83,10 @@ Supporting repositories: [Gallery](https://github.com/donfelohke/Gallery) (asset
 - [GitHub](https://github.com/donfelohke)
 - [X](https://x.com/donfelohke)
 
-For loc-care enquiries, use the NAKEBUSEN website and its published contact route.
+For loc-care enquiries, use the contact route published on the NAKEBUSEN website.
 
 ---
 
-**GRACE · GRIT · GLORY**  
-**GENJE ZA WARENA**
+**F3L0H 🇰🇪 · @donfelohke · #HisGenjeness**  
+**GRACE · GRIT · GLORY · GENJE ZA WARENA**  
+**BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.**
