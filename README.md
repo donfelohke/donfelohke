@@ -37,16 +37,15 @@ I work across loc care, libre-first systems and creative expression. Each practi
 
 Supporting repositories: [Gallery](https://github.com/donfelohke/Gallery) (asset governance), [dwl-guile](https://github.com/donfelohke/dwl-guile) (Guile-configurable compositor), and [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) (GNU Guix Home integration).
 
+## Portfolio documentation
 
-## Documentation and governance
-
+- [Portfolio-wide operating map and overhaul register](docs/PORTFOLIO-OVERHAUL-2026-12-15.md) — ten-repository roles, authority boundaries, quality gates, open work and release criteria.
 - [Profile documentation index](docs/README.md) — identity, ecosystem alignment, research navigation, asset credits and maintenance.
-
 - [Canonical identity record](FELOH-CANONICAL-IDENTITY-2026-11-27.md) — identity, terminology and cross-project boundaries.
 - [Profile asset and credit guide](docs/PROFILE-ASSET-AND-CREDIT-GUIDE-2026-11-24.md) — rights, attribution and image-use requirements.
 - [Project quality and assurance review](docs/QUALITY-AND-ASSURANCE-2026-12-03.md) — publication and evidence standards.
 - [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — shared capability map and repository ownership.
-
+- [Portfolio-wide documentation and assurance standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared review and publication requirements.
 
 ## Working principles
 
