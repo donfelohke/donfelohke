@@ -4,6 +4,7 @@
 
 ## Portfolio operations
 
+- [Portfolio review and improvement plan](PORTFOLIO-REVIEW-2026-12-15.md) — findings, priorities, evidence boundaries and next actions.
 - [Portfolio-wide operating map and overhaul register](PORTFOLIO-OVERHAUL-2026-12-15.md) — ten-repository roles, public navigation, authority boundaries, current audit position, open work and portfolio quality gates.
 
 ## Identity and ecosystem
