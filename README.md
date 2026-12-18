@@ -61,7 +61,9 @@ Repository documentation distinguishes upstream work, local changes, research, i
 
 ## Start here
 
-1. [Public website](https://donfelohke.github.io/) — NAKEBUSEN-first public entry.
+The public website is the primary audience-facing entry point. This GitHub profile is the secondary discovery and developer-navigation surface; specialist repositories remain authoritative for their own work.
+
+1. [FELOH public website](https://donfelohke.github.io/) — primary public front door for the person, worldview, three practices, ideas, research, projects and participation.
 2. [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — loc-care enterprise.
 3. [WARENA](https://github.com/donfelohke/WARENA) — engineering practice.
 4. [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared knowledge and governance.
