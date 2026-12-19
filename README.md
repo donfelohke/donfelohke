@@ -61,6 +61,8 @@ Repository documentation distinguishes upstream work, local changes, research, i
 
 ## Start here
 
+- [Portfolio operating guide](docs/PORTFOLIO-OPERATING-GUIDE.md) — scope, evidence and review boundaries.
+
 1. [Public website](https://donfelohke.github.io/) — NAKEBUSEN-first public entry.
 2. [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — loc-care enterprise.
 3. [WARENA](https://github.com/donfelohke/WARENA) — engineering practice.
