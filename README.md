@@ -72,7 +72,7 @@ Repository documentation distinguishes upstream work, local changes, research, i
 
 ## Portfolio system\n\nThe portfolio is maintained as one coherent public system across the website and eight owned repositories. Each specialist repository retains its own authority; the website prioritises NAKEBUSEN enquiries while the profile README routes visitors to inspectable engineering, creative and research work.\n\n- [FELOH Portfolio System & Public Presentation](docs/PORTFOLIO-SYSTEM-AND-PUBLIC-PRESENTATION-2026-12-21.md) — canonical portfolio architecture, ownership map, evidence rules, audience journeys and public design direction.\n\n## Portfolio documentation
 
-- [Portfolio review and improvement plan](docs/PORTFOLIO-REVIEW-2026-12-15.md) — findings, priorities, evidence boundaries and next actions.
+- [Current portfolio system and review (2026-12-21)](docs/PORTFOLIO-REVIEW-2026-12-21.md) — verified eight-repository inventory, ownership corrections, homepage design research, cross-repository README alignment and remaining release gates.\n- [Historical portfolio review (2026-12-15)](docs/PORTFOLIO-REVIEW-2026-12-15.md) — retained as a dated before-state record.
 - [Portfolio operating map](docs/PORTFOLIO-OVERHAUL-2026-12-15.md) — historical portfolio roles and release gates; use the current eight-repository ownership audit for the verified inventory.
 - [Documentation index](docs/README.md) — identity, ecosystem alignment, research navigation and maintenance.
 - [Canonical identity record](FELOH-CANONICAL-IDENTITY-2026-11-27.md).
