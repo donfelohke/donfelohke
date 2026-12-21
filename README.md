@@ -42,10 +42,10 @@ A creative practice exploring sound, E-Genge, livecoding, choreography and embod
 
 ## Engineering in the open
 
-Supporting repositories:
+External engineering references (not owned portfolio repositories):
 
-- [dwl-guile](https://github.com/donfelohke/dwl-guile) — Guile-configurable dwl compositor work.
-- [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) — GNU Guix Home integration.
+- [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) — externally maintained Guile-configurable dwl fork.
+- [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) — external GNU Guix Home integration.
 
 Repository documentation distinguishes upstream work, local changes, research, implementation and validation. A research plan is not a shipped feature; a passing build is not runtime or deployment proof.
 
@@ -73,7 +73,7 @@ Repository documentation distinguishes upstream work, local changes, research, i
 ## Portfolio documentation
 
 - [Portfolio review and improvement plan](docs/PORTFOLIO-REVIEW-2026-12-15.md) — findings, priorities, evidence boundaries and next actions.
-- [Portfolio operating map](docs/PORTFOLIO-OVERHAUL-2026-12-15.md) — ten-repository roles, authority boundaries and release gates.
+- [Portfolio operating map](docs/PORTFOLIO-OVERHAUL-2026-12-15.md) — historical portfolio roles and release gates; use the current eight-repository ownership audit for the verified inventory.
 - [Documentation index](docs/README.md) — identity, ecosystem alignment, research navigation and maintenance.
 - [Canonical identity record](FELOH-CANONICAL-IDENTITY-2026-11-27.md).
 - [Profile asset and credit guide](docs/PROFILE-ASSET-AND-CREDIT-GUIDE-2026-11-24.md).
