@@ -6,7 +6,7 @@
 
 - [Portfolio analysis and recommendations](PORTFOLIO-ANALYSIS-AND-RECOMMENDATIONS-2026-12-15.md) — repository-by-repository assessment, strategic conclusions, priorities, risks and decision register.
 - [Portfolio research and proposals](PORTFOLIO-RESEARCH-AND-PROPOSALS-2026-12-15.md) — ten-repository research, evidence-backed proposals, priorities, risks and decisions requested.\n- [Portfolio review and improvement plan](PORTFOLIO-REVIEW-2026-12-15.md) — findings, priorities, evidence boundaries and next actions.
-- [Portfolio-wide operating map and overhaul register](PORTFOLIO-OVERHAUL-2026-12-15.md) — ten-repository roles, public navigation, authority boundaries, current audit position, open work and portfolio quality gates.
+- [Portfolio-wide operating map and overhaul register](PORTFOLIO-OVERHAUL-2026-12-15.md) — historical roles and quality gates; verify current ownership against the 21 December audit.
 
 ## Identity and ecosystem
 
@@ -26,6 +26,10 @@
 - [Repository upgrade plan](REPOSITORY-UPGRADE-PLAN-2026-11-21.md) — historical planning record; verify current PR and implementation state before relying on its action list.
 - [AI-assisted development guidance](../AI-ASSISTED-DEVELOPMENT.md) — human accountability and safe AI-assisted changes.
 - [Portfolio-wide documentation and assurance standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared documentation, evidence, navigation, review and publication requirements.
+
+## Current ownership and authority
+
+The verified portfolio contains eight owned repositories. The two Guile projects under `engstrand-config` are external technical references, not owned portfolio repositories. Historical ten-repository descriptions remain archival and must not be used as current ownership evidence. See the [ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
 
 ## Authority
 
