@@ -70,7 +70,7 @@ Repository documentation distinguishes upstream work, local changes, research, i
 5. [IKAI](https://github.com/donfelohke/Ikai) — reflective-computing research.
 6. [GENJE](https://github.com/donfelohke/Genje) — creative practice.
 
-## Portfolio documentation
+## Portfolio system\n\nThe portfolio is maintained as one coherent public system across the website and eight owned repositories. Each specialist repository retains its own authority; the website prioritises NAKEBUSEN enquiries while the profile README routes visitors to inspectable engineering, creative and research work.\n\n- [FELOH Portfolio System & Public Presentation](docs/PORTFOLIO-SYSTEM-AND-PUBLIC-PRESENTATION-2026-12-21.md) — canonical portfolio architecture, ownership map, evidence rules, audience journeys and public design direction.\n\n## Portfolio documentation
 
 - [Portfolio review and improvement plan](docs/PORTFOLIO-REVIEW-2026-12-15.md) — findings, priorities, evidence boundaries and next actions.
 - [Portfolio operating map](docs/PORTFOLIO-OVERHAUL-2026-12-15.md) — historical portfolio roles and release gates; use the current eight-repository ownership audit for the verified inventory.
