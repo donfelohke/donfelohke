@@ -2,12 +2,17 @@
 
 **Record:** PORTFOLIO-OVERHAUL-2026-12-15  
 **Date:** 15 December 2026  
+**Ownership correction:** 21 December 2026
 **Status:** ACTIVE PORTFOLIO AUDIT / IMPLEMENTATION REGISTER  
 **Owner:** Don Feloh · @donfelohke
 
+## Ownership correction · 21 December 2026
+
+The authenticated owner inventory confirms eight repositories under @donfelohke. The two Guile projects listed in this register are external repositories under engstrand-config. Historical links and PR references under the former owner must not be treated as proof of ownership or reattributed to the external projects.
+
 ## 1. Purpose
 
-This record is the profile-level navigation and execution map for the ten-repository FELOH GitHub portfolio. It makes the public entry points, repository responsibilities, authority boundaries and quality gates legible without creating a parallel technical or research canon.
+This record is the profile-level navigation and execution map for the eight-repository FELOH-owned GitHub portfolio plus two external engineering references. It makes the public entry points, repository responsibilities, authority boundaries and quality gates legible without creating a parallel technical or research canon.
 
 This is an index and audit register, not a claim that every repository, source file, workflow, release, branch rule, deployed service or runtime has been fully audited.
 
@@ -22,7 +27,7 @@ The portfolio is a coordinated polyrepo ecosystem:
 - **Creative practice:** GENJE owns creative, musical, movement and embodied expression.
 - **Shared governance:** FELOH Corpus connects identity, terminology, research provenance, decisions and cross-project navigation.
 - **Asset governance:** Gallery records rights, consent, provenance and publication approvals; it is not a public CDN or fifth practice domain.
-- **Supporting engineering:** dwl-guile and home-service-dwl-guile remain focused WARENA engineering repositories.
+- **External engineering references:** engstrand-config/dwl-guile and engstrand-config/home-service-dwl-guile are independent external projects relevant to WARENA engineering research; neither is FELOH-owned.
 
 **GRACE = NAKEBUSEN · GRIT = WARENA · GLORY = GENJE.**  
 **ONLY NAKEBUSEN TRANSACTS.**
@@ -39,8 +44,8 @@ The portfolio is a coordinated polyrepo ecosystem:
 | [Ikai](https://github.com/donfelohke/Ikai) | Reflective-computing research / work in progress | [Documentation index](https://github.com/donfelohke/Ikai/blob/main/docs/README.md) and research evidence/release criteria | README inspected. Not a released product, medical device, surveillance product or commercial interface. |
 | [Genje](https://github.com/donfelohke/Genje) | Creative and embodied expression | [Documentation index](https://github.com/donfelohke/Genje/blob/main/docs/README.md) and creative provenance records | README inspected. Creative works, formats, cultural context, authorship and consent must remain explicit. |
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset rights, consent and publication governance | [Asset manifest](https://github.com/donfelohke/Gallery/blob/main/ASSET-MANIFEST.md) and approval workflow | README inspected. No asset is public merely because it is uploaded, generated, committed or merged. |
-| [dwl-guile](https://github.com/donfelohke/dwl-guile) | Supporting WARENA compositor engineering | Repository README, build files and provenance records | README inspected. Compile, launch, session and functional validation are distinct; upstream licensing and local delta must be preserved. |
-| [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) | Supporting GNU Guix Home integration | [Org implementation guide](https://github.com/donfelohke/home-service-dwl-guile/blob/main/README.org) | README inspected. Current package source follows the upstream engstrand-config v2.0.2 tag; it is not assumed to package the separate WARENA fork. Evaluation, build, activation and runtime evidence remain distinct. |
+| [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) (external) | External reference for WARENA compositor engineering | External repository README, build files and provenance records | Not FELOH-owned. Compile, launch, session and functional validation are distinct; upstream licensing and local delta must be preserved. |
+| [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) (external) | External GNU Guix Home integration reference | [Org implementation guide](https://github.com/engstrand-config/home-service-dwl-guile/blob/main/README.org) | Not FELOH-owned. Evaluation, build, activation and runtime evidence remain distinct; do not infer that it packages a separate WARENA fork. |
 
 ## 4. Public navigation and pinned repositories
 
