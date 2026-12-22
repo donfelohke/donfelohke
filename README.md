@@ -32,6 +32,15 @@ A creative practice exploring sound, E-Genge, livecoding, choreography and embod
 
 [Explore creative practice →](https://github.com/donfelohke/Genje)
 
+## Selected work — inspect the source
+
+These are source-linked research and project records, with maturity stated plainly. They are not presented as finished products or deployed systems.
+
+- **[The Land Before Kenya](https://github.com/donfelohke/feloh-corpus/blob/main/docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md)** — living historical synthesis framework; evidence and interpretation remain open to revision.
+- **[WARENA XR & Spatial Computing](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md)** — Linux spatial-computing architecture research; no device qualification or deployment is claimed.
+- **[GENJE Movement Notation & Interoperability](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md)** — proposed validation protocol; no completed parser or benchmark is claimed.
+- **[IKAI Mirror M1 Engineering Validation](https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md)** — research/work in progress; not a released product.
+
 ## Research and shared foundations
 
 - **[IKAI](https://github.com/donfelohke/Ikai)** — reflective-computing research at the intersection of NAKEBUSEN and WARENA. **Research / work in progress**, not a released product. Guiding principle: *a mirror, not a judge*.
@@ -102,7 +111,3 @@ For loc-care enquiries, use the contact route published on the NAKEBUSEN website
 **GRACE · GRIT · GLORY · GENJE ZA WARENA**  
 **BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.**
 
-
-## Public presentation alignment
-
-The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care conversion in Eldoret and provides a secondary, source-linked F3L0H portfolio. The editorial direction is beauty editorial × technical minimalism: expressive serif headings, readable interface sans and monospace project metadata. Show work rather than unsupported claims; use authentic imagery only with channel-specific approval. The website is a presentation surface, not the authority for specialist records. Grace = NAKEBUSEN; Grit = WARENA; Glory = GENJE. Only NAKEBUSEN transacts. WARENA enables; GENJE expresses; IKAI researches; Gallery governs assets; the corpus governs shared records. Distinguish live work, prototypes and research; verify source links and status before publication. See the [public page source](https://github.com/donfelohke/donfelohke.github.io) and [corpus](https://github.com/donfelohke/feloh-corpus).
