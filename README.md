@@ -22,7 +22,7 @@ I build across **loc care, libre-first systems engineering and creative expressi
 | Expression | Practice | What it covers |
 |---|---|---|
 | **GRACE** | [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) | Loc care, beauty, heritage, craft and enterprise. Current operating base: Eldoret, Kenya. |
-| **GRIT** | [WARENA](https://github.com/donfelohke/WARENA) | Libre-first GNU/Linux, systems engineering, infrastructure, reproducibility and user control. |
+| **GRIT** | [WARENA](https://github.com/donfelohke/WARENA) | Libre-first systems engineering across GNU/Linux and other interoperable environments, with emphasis on infrastructure, reproducibility and user control. |
 | **GLORY** | [GENJE](https://github.com/donfelohke/Genje) | Genge-rooted sound, livecoding, choreography, movement and creative expression. |
 
 Supporting repositories:
