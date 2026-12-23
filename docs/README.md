@@ -1,41 +1,51 @@
 # Profile repository — documentation index
 
-**Purpose:** navigate the documentation that supports the public F3L0H / @donfelohke profile. This index is a navigation aid, not a replacement for the FELOH Corpus or specialist repositories.
+**Purpose:** navigate the documentation supporting the public F3L0H / @donfelohke profile. This index is a navigation aid, not a replacement for the FELOH Corpus or specialist repositories.
 
-## Portfolio operations
+## Current portfolio authority
 
-- [Portfolio analysis and recommendations](PORTFOLIO-ANALYSIS-AND-RECOMMENDATIONS-2026-12-15.md) — repository-by-repository assessment, strategic conclusions, priorities, risks and decision register.
-- [Portfolio research and proposals](PORTFOLIO-RESEARCH-AND-PROPOSALS-2026-12-15.md) — ten-repository research, evidence-backed proposals, priorities, risks and decisions requested.\n- [Portfolio review and improvement plan](PORTFOLIO-REVIEW-2026-12-15.md) — findings, priorities, evidence boundaries and next actions.
-- [Portfolio-wide operating map and overhaul register](PORTFOLIO-OVERHAUL-2026-12-15.md) — historical roles and quality gates; verify current ownership against the 21 December audit.
+- [FELOH Portfolio System & Public Presentation](PORTFOLIO-SYSTEM-AND-PUBLIC-PRESENTATION-2026-12-21.md) — current shared portfolio architecture, ownership, audience journeys, maturity labels and publication gates.
+- [Portfolio operating guide](PORTFOLIO-OPERATING-GUIDE.md) — review procedure, evidence discipline and authority boundaries.
+- [Current portfolio review](PORTFOLIO-REVIEW-2026-12-21.md) — verified eight-repository inventory, ownership corrections, alignment findings and remaining release gates.
+- [Portfolio analysis and recommendations](PORTFOLIO-ANALYSIS-AND-RECOMMENDATIONS-2026-12-15.md) — dated strategic assessment; consult newer records for current decisions.
 
 ## Identity and ecosystem
 
-- [Canonical identity record](../FELOH-CANONICAL-IDENTITY-2026-11-27.md) — authored identity, practice roles and current public presentation.
-- [Portfolio identity record](../PORTFOLIO-IDENTITY-2026-10-31.md) — historical identity development and portfolio context.
+- [Canonical identity record](../FELOH-CANONICAL-IDENTITY-2026-11-27.md) — authored identity, practice roles and terminology.
 - [Ecosystem alignment](ECOSYSTEM-ALIGNMENT-2026-11-24.md) — repository responsibilities and cross-project boundaries.
-- [Ecosystem update](ECOSYSTEM-UPDATE-2026-11-22.md) — dated alignment record; consult newer canonical records for current decisions.
+- [Portfolio identity record](../PORTFOLIO-IDENTITY-2026-10-31.md) — historical identity development; archival context only.
 
 ## Research and provenance
 
-- [Before Africa research index](BEFORE-AFRICA-RESEARCH-INDEX-2026-11-07.md) — profile-level discovery pointer to the wider historical research programme; the FELOH Corpus owns substantive research and evidence registers.
+- [Before Africa research index](BEFORE-AFRICA-RESEARCH-INDEX-2026-11-07.md) — profile-level discovery pointer; the FELOH Corpus owns substantive research and evidence registers.
 - [Profile asset and credit guide](PROFILE-ASSET-AND-CREDIT-GUIDE-2026-11-24.md) — attribution, image provenance, rights and appropriate reuse.
 
 ## Quality and maintenance
 
-- [Profile quality and assurance review](QUALITY-AND-ASSURANCE-2026-12-03.md) — identity copy, repository discovery, design/readability and profile maintenance.
-- [Repository upgrade plan](REPOSITORY-UPGRADE-PLAN-2026-11-21.md) — historical planning record; verify current PR and implementation state before relying on its action list.
+- [Profile quality and assurance review](QUALITY-AND-ASSURANCE-2026-12-03.md) — dated findings on identity copy, repository discovery, readability and maintenance.
 - [AI-assisted development guidance](../AI-ASSISTED-DEVELOPMENT.md) — human accountability and safe AI-assisted changes.
 - [Portfolio-wide documentation and assurance standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared documentation, evidence, navigation, review and publication requirements.
 
-## Current ownership and authority
+## Ownership and authority
 
-The verified portfolio contains eight owned repositories. The two Guile projects under `engstrand-config` are external technical references, not owned portfolio repositories. Historical ten-repository descriptions remain archival and must not be used as current ownership evidence. See the [ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
+The current portfolio inventory contains eight repositories owned by `donfelohke`:
 
-## Authority
+1. [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) — public website.
+2. [donfelohke](https://github.com/donfelohke/donfelohke) — founder profile.
+3. [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — loc-care enterprise.
+4. [WARENA](https://github.com/donfelohke/WARENA) — engineering and infrastructure.
+5. [Genje](https://github.com/donfelohke/Genje) — creative practice.
+6. [Ikai](https://github.com/donfelohke/Ikai) — reflective-computing research.
+7. [feloh-corpus](https://github.com/donfelohke/feloh-corpus) — shared governance and knowledge.
+8. [Gallery](https://github.com/donfelohke/Gallery) — asset rights and publication governance.
+
+The two Guile projects under `engstrand-config` are external technical references, not owned portfolio repositories. Historical ten-repository descriptions are archival and must not be used as current ownership evidence. See the [ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
+
+## Authority map
 
 - Shared identity, terminology, governance and cross-project navigation: [FELOH Corpus](https://github.com/donfelohke/feloh-corpus).
 - Business facts and transactions: [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — **ONLY NAKEBUSEN TRANSACTS**.
-- Technical implementation: [WARENA](https://github.com/donfelohke/WARENA) and its supporting engineering repositories.
+- Technical implementation: [WARENA](https://github.com/donfelohke/WARENA).
 - Reflective-computing research: [IKAI](https://github.com/donfelohke/Ikai).
 - Creative and embodied practice: [GENJE](https://github.com/donfelohke/Genje).
 - Asset rights and release approvals: [Gallery](https://github.com/donfelohke/Gallery).
