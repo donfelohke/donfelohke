@@ -29,8 +29,8 @@ The revision reduces doctrine-heavy repetition, moves the three practices forwar
 | Research | [Ikai](https://github.com/donfelohke/Ikai) | Reflective-computing research | Research / work in progress; not a released product. |
 | Creative | [Genje](https://github.com/donfelohke/Genje) | Sound, code, movement and performance | Creative practice; not a checkout or booking surface. |
 | Asset governance | [Gallery](https://github.com/donfelohke/Gallery) | Rights, consent, provenance and publication approvals | Supporting governance repository, not a practice domain or public CDN. |
-| Supporting engineering | [dwl-guile](https://github.com/donfelohke/dwl-guile) | Guile-configurable dwl compositor work | Fork/local engineering work; upstream licence and attribution remain material. |
-| Supporting engineering | [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) | GNU Guix Home integration | Integration layer; evaluate, build, activation and runtime evidence are separate. |
+| External reference | [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) | Guile-configurable dwl compositor project | External project; WARENA's configuration or integration does not imply source ownership or maintenance. |
+| External reference | [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) | Guix Home integration project | External project; no WARENA source ownership or maintenance claim. |
 
 ## Findings
 

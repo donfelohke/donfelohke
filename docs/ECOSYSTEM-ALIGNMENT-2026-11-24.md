@@ -19,7 +19,7 @@
 
 ## Repository roles
 
-The FELOH Corpus is the shared source of record. Specialist repositories own their detailed practice and implementation records. Gallery governs asset-level provenance, rights, consent and approval. dwl-guile and home-service-dwl-guile are supporting WARENA technical works, not additional practice domains.
+The FELOH Corpus is the shared source of record. Specialist repositories own their detailed practice and implementation records. Gallery governs asset-level provenance, rights, consent and approval. The `engstrand-config/dwl-guile` and `engstrand-config/home-service-dwl-guile` projects are external technical references used in WARENA research; WARENA owns its own configuration and integration policy, not those projects' source code or maintenance.
 
 **ONLY NAKEBUSEN TRANSACTS.** WARENA, IKAI and GENJE are not separate checkout or booking interfaces. “GENJE ZA WARENA | NAKEBUSEN” is a shared creative/public signature, not a merger of the practices.
 
@@ -37,7 +37,7 @@ The public website repository is a separate publication surface and was intentio
 - [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) · [WARENA](https://github.com/donfelohke/WARENA)
 - [IKAI](https://github.com/donfelohke/Ikai) · [GENJE](https://github.com/donfelohke/Genje)
 - [Gallery](https://github.com/donfelohke/Gallery)
-- [dwl-guile](https://github.com/donfelohke/dwl-guile) · [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile)
+- [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) · [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) (external references)
 - [Public website — excluded from this update](https://donfelohke.github.io/)
 
 ## Shared brand reference
