@@ -3,99 +3,76 @@
 **@donfelohke · #HisGenjeness**  
 Founder · CTO · Loctician · Creative Technologist
 
-I build across **loc care, libre-first computing and creative expression**—with each practice retaining its own purpose, evidence and authority.
+I build across **loc care, libre-first systems engineering and creative expression**. The work is organised as distinct practices, with shared standards for evidence, authorship, governance and human agency.
 
-**NAKEBUSEN · WARENA POWERED**  
 **GRACE · GRIT · GLORY**  
+**NAKEBUSEN · WARENA POWERED**  
 **GENJE ZA WARENA**
 
-## The work
+## Start here
 
-### GRACE — [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN)
-**Loc care · beauty · heritage · enterprise**
+- **[FELOH public website](https://donfelohke.github.io/)** — primary public entry point.
+- **[NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN)** — loc-care services and enterprise operations.
+- **[WARENA](https://github.com/donfelohke/WARENA)** — systems engineering and infrastructure.
+- **[GENJE](https://github.com/donfelohke/Genje)** — Genge-rooted sound, code, movement and performance.
+- **[FELOH Corpus](https://github.com/donfelohke/feloh-corpus)** — shared knowledge, evidence and governance.
 
-A loc-care practice grounded in dignity, craft and considered service. Eldoret is the current operating base; Lodwar is part of the enterprise's origin and cultural provenance.
+## The practices
 
-[Explore services and operations →](https://github.com/donfelohke/NAKEBUSEN)
+| Expression | Practice | What it covers |
+|---|---|---|
+| **GRACE** | [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) | Loc care, beauty, heritage, craft and enterprise. Current operating base: Eldoret, Kenya. |
+| **GRIT** | [WARENA](https://github.com/donfelohke/WARENA) | Libre-first systems engineering across GNU/Linux and other interoperable environments, with emphasis on infrastructure, reproducibility and user control. |
+| **GLORY** | [GENJE](https://github.com/donfelohke/Genje) | Genge-rooted sound, livecoding, choreography, movement and creative expression. |
 
-### GRIT — [WARENA](https://github.com/donfelohke/WARENA)
-**Systems engineering · GNU/Linux · infrastructure**
+Supporting repositories:
 
-Libre-first engineering research and development, with emphasis on local-first systems, reproducibility, interoperability and user control.
-
-[Explore engineering and research →](https://github.com/donfelohke/WARENA)
-
-### GLORY — [GENJE](https://github.com/donfelohke/Genje)
-**Genge-rooted sound · code · movement · performance**
-
-A creative practice exploring sound, E-Genge, livecoding, choreography and embodied expression.
-
-[Explore creative practice →](https://github.com/donfelohke/Genje)
-
-## Selected work — inspect the source
-
-These are source-linked research and project records, with maturity stated plainly. They are not presented as finished products or deployed systems.
-
-- **[The Land Before Kenya](https://github.com/donfelohke/feloh-corpus/blob/main/docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md)** — living historical synthesis framework; evidence and interpretation remain open to revision.
-- **[WARENA XR & Spatial Computing](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md)** — Linux spatial-computing architecture research; no device qualification or deployment is claimed.
-- **[GENJE Movement Notation & Interoperability](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md)** — proposed validation protocol; no completed parser or benchmark is claimed.
-- **[IKAI Mirror M1 Engineering Validation](https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md)** — research/work in progress; not a released product.
-
-## Research and shared foundations
-
-- **[IKAI](https://github.com/donfelohke/Ikai)** — reflective-computing research at the intersection of NAKEBUSEN and WARENA. **Research / work in progress**, not a released product. Guiding principle: *a mirror, not a judge*.
-- **[FELOH Corpus](https://github.com/donfelohke/feloh-corpus)** — shared governance, terminology, evidence, provenance and cross-project navigation. It connects specialist records; it does not replace them.
+- **[IKAI](https://github.com/donfelohke/Ikai)** — reflective-computing research; work in progress, not a released product.
+- **[FELOH Corpus](https://github.com/donfelohke/feloh-corpus)** — shared terminology, evidence, provenance, governance and cross-project navigation.
 - **[Gallery](https://github.com/donfelohke/Gallery)** — asset rights, consent, provenance and publication governance.
 
-**FELOH is the human founder, author and decision-maker.** The practices describe distinct work; they do not replace human authorship.
+**FELOH is the human founder, author and decision-maker.** The practices have distinct purposes and authorities.
 
-## Engineering in the open
+## Selected work
 
-External engineering references (not owned portfolio repositories):
+These links lead to inspectable source records. Their status is stated explicitly; research is not presented as a shipped product.
 
-- [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) — externally maintained Guile-configurable dwl fork.
-- [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) — external GNU Guix Home integration.
-
-Repository documentation distinguishes upstream work, local changes, research, implementation and validation. A research plan is not a shipped feature; a passing build is not runtime or deployment proof.
+- **[The Land Before Kenya](https://github.com/donfelohke/feloh-corpus/blob/main/docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md)** — living historical synthesis; evidence and interpretation remain open to revision.
+- **[WARENA XR & Spatial Computing](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md)** — architecture research; no device qualification or deployment is claimed.
+- **[GENJE Movement Notation & Interoperability](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md)** — proposed validation protocol; no completed parser or benchmark is claimed.
+- **[IKAI Mirror M1 Engineering Validation](https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md)** — research / work in progress; not a released product.
+- **[Kenya–Africa power, people and sovereignty](https://github.com/donfelohke/feloh-corpus/pull/194)** — active research update, subject to review.
+- **[Agenda 2063, EAC/Jumuiya and CARICOM](https://github.com/donfelohke/feloh-corpus/pull/191)** — initial comparative research dossier, subject to review.
 
 ## How I work
 
 - **Freedom:** libre-first, local-first and interoperable; avoid unnecessary lock-in.
 - **Craft:** reuse mature work, adapt carefully and credit upstream authors.
-- **Evidence:** identify sources, methods, revision, results and limitations.
-- **Authority:** keep business, engineering, research, creative work and asset governance in their proper homes.
+- **Evidence:** distinguish source, interpretation, proposal, implementation, validation and unknowns.
+- **Authority:** keep enterprise, engineering, research, creative work and asset governance in their proper homes.
 - **Human agency:** preserve consent, authorship, privacy and accountable decisions.
 
-**ONLY NAKEBUSEN TRANSACTS.** Commercial enquiries, service agreements and payments belong to NAKEBUSEN—not WARENA, IKAI, GENJE, Gallery or the Corpus.
+**ONLY NAKEBUSEN TRANSACTS COMMERCIALLY.** WARENA enables; GENJE expresses; IKAI researches. The Corpus governs shared records and Gallery governs asset permissions. Voluntary support for independent works is distinct from NAKEBUSEN service payments.
 
-## Start here
+## Engineering in the open
 
-- [Portfolio operating guide](docs/PORTFOLIO-OPERATING-GUIDE.md) — scope, evidence and review boundaries.
+External references—not FELOH-owned portfolio repositories:
 
-The public website is the primary audience-facing entry point. This GitHub profile is the secondary discovery and developer-navigation surface; specialist repositories remain authoritative for their own work.
+- [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) — externally maintained Guile-configurable dwl fork.
+- [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) — external GNU Guix Home integration.
 
-1. [FELOH public website](https://donfelohke.github.io/) — primary public front door for the person, worldview, three practices, ideas, research, projects and participation.
-2. [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — loc-care enterprise.
-3. [WARENA](https://github.com/donfelohke/WARENA) — engineering practice.
-4. [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared knowledge and governance.
-5. [IKAI](https://github.com/donfelohke/Ikai) — reflective-computing research.
-6. [GENJE](https://github.com/donfelohke/Genje) — creative practice.
+Repository documentation distinguishes upstream work, local changes, research, implementation and validation. A passing build is not proof of runtime behaviour; a source merge is not proof of deployment.
 
-## Portfolio system
+## Portfolio standards
 
-The portfolio is maintained as one coherent public system across the website and eight owned repositories. Each specialist repository retains its own authority; the website prioritises NAKEBUSEN enquiries while the profile README routes visitors to inspectable engineering, creative and research work.
+The public website is the audience-facing entry point. GitHub is the source, history, documentation and contribution layer. Specialist repositories remain authoritative for their own work.
 
-- [FELOH Portfolio System & Public Presentation](docs/PORTFOLIO-SYSTEM-AND-PUBLIC-PRESENTATION-2026-12-21.md) — canonical portfolio architecture, ownership map, evidence rules, audience journeys and public design direction.
-
-## Portfolio documentation
-
-- [Current portfolio system and review (2026-12-21)](docs/PORTFOLIO-REVIEW-2026-12-21.md) — verified eight-repository inventory, ownership corrections, homepage design research, cross-repository README alignment and remaining release gates.
-- [Historical portfolio review (2026-12-15)](docs/PORTFOLIO-REVIEW-2026-12-15.md) — retained as a dated before-state record.
-- [Portfolio operating map](docs/PORTFOLIO-OVERHAUL-2026-12-15.md) — historical portfolio roles and release gates; use the current eight-repository ownership audit for the verified inventory.
-- [Documentation index](docs/README.md) — identity, ecosystem alignment, research navigation and maintenance.
-- [Canonical identity record](FELOH-CANONICAL-IDENTITY-2026-11-27.md).
-- [Profile asset and credit guide](docs/PROFILE-ASSET-AND-CREDIT-GUIDE-2026-11-24.md).
-- [Project quality and assurance review](docs/QUALITY-AND-ASSURANCE-2026-12-03.md).
+- [Portfolio system and public presentation](docs/PORTFOLIO-SYSTEM-AND-PUBLIC-PRESENTATION-2026-12-21.md) — ownership, audience journeys, maturity and evidence rules.
+- [Portfolio operating guide](docs/PORTFOLIO-OPERATING-GUIDE.md) — review procedure and authority boundaries.
+- [Current portfolio review](docs/PORTFOLIO-REVIEW-2026-12-21.md) — verified inventory, alignment findings and release gates.
+- [Documentation index](docs/README.md) — profile governance, research and maintenance.
+- [Canonical identity record](FELOH-CANONICAL-IDENTITY-2026-11-27.md) — authored identity and terminology.
+- [Quality and assurance review](docs/QUALITY-AND-ASSURANCE-2026-12-03.md) — dated quality baseline.
 
 ## Connect
 
@@ -110,4 +87,3 @@ For loc-care enquiries, use the contact route published on the NAKEBUSEN website
 **F3L0H 🇰🇪 · @donfelohke · #HisGenjeness**  
 **GRACE · GRIT · GLORY · GENJE ZA WARENA**  
 **BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.**
-
