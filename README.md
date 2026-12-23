@@ -87,3 +87,8 @@ For loc-care enquiries, use the contact route published on the NAKEBUSEN website
 **F3L0H 🇰🇪 · @donfelohke · #HisGenjeness**  
 **GRACE · GRIT · GLORY · GENJE ZA WARENA**  
 **BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.**
+
+
+## Public copy and editorial standard
+
+This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). Use concise, first-person where appropriate, demonstrative and inspectable language. Present actual founder roles and distinct practices. Link to specialist repositories rather than duplicating technical or operational detail. Selected work needs accurate maturity labels and authoritative source links. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/pull/353) governs audience routing; this repository remains authoritative for its specialist records.

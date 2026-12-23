@@ -134,3 +134,19 @@ These references inform design decisions; they do not override the user's brand 
 
 **F3L0H 🇰🇪 · GRACE · GRIT · GLORY**  
 **Beautiful Roots. Sovereign Systems.**
+
+
+## Public copy and presentation standard · 23 December 2026
+
+The cross-repository editorial authority is the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). It applies **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL** without collapsing the practices into one generic agency voice. Each public section must provide a distinctive signal, a plain explanation, inspectable proof, a real action and any necessary boundary.
+
+The [website page-by-page editorial blueprint](https://github.com/donfelohke/donfelohke.github.io/pull/353) governs the NAKEBUSEN-first conversion path and the subsequent founder portfolio journey. Specialist repositories remain authoritative for their own claims and evidence. Keep project maturity explicit; never treat repository presence, a merged pull request or passing CI as proof of a deployed product or real-world outcome.
+
+### Practice-specific presentation
+
+- **NAKEBUSEN / GRACE:** loc-care offer, fixed scope/prices, Eldoret, direct enquiry and explicit booking/payment safeguards.
+- **WARENA / GRIT:** systems, workloads, architecture, reproducibility, validation and operational limits.
+- **GENJE / GLORY:** actual sound, movement, code, performance, authorship, collaborators and provenance.
+- **IKAI:** research questions, privacy, participant authority, validation and unreleased status.
+- **FELOH Corpus:** shared canon, evidence, provenance and institutional governance.
+- **Gallery:** rights, consent, asset origin and scoped publication approval.

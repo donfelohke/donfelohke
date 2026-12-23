@@ -17,3 +17,11 @@ Read `README.md` and the [FELOH Corpus](https://github.com/donfelohke/feloh-corp
 - Verify every changed URL and claim against current repository evidence.
 - Distinguish research, prototype, live, historical, and unverified work.
 - Do not claim deployment, integration, or external account verification without evidence.
+
+
+## Public copy and editorial standard
+- Apply the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) to public summaries, repository descriptions and project updates.
+- Keep this repository's specialist facts, evidence and maturity authoritative here; link to the shared standard rather than duplicating it.
+- Use the F3L0H founder profile register: Use concise, first-person where appropriate, demonstrative and inspectable language. Present actual founder roles and distinct practices. Link to specialist repositories rather than duplicating technical or operational detail. Selected work needs accurate maturity labels and authoritative source links.
+- Do not invent outcomes, metrics, credits, capabilities, permissions, releases or deployment status.
+- Use focused branches and pull requests; preserve provenance and human review boundaries.
