@@ -45,9 +45,9 @@ These links lead to inspectable source records. Their status is stated explicitl
 - **[Movement + Compute Research Atlas](https://github.com/donfelohke/WARENA/blob/main/docs/research/MOVEMENT-AND-COMPUTE-FOUNDATIONS-RESEARCH-ATLAS-2026-12-24.md)** — foundations and research map for movement notation, data, computational movement and African Movement Computing.
 - **[KineKit Workbench Architecture](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-KINEKIT-TOOLKIT-AND-WORKBENCH-ARCHITECTURE-2026-12-24.md)** — proposed local-first movement research workbench; not implemented or validated.
 - **[African Digital Sovereignty Research](https://github.com/donfelohke/WARENA/pull/106)** — GNUnet/GNS, GNU Taler, PAPSS, PesaLink and Kenyan payment-infrastructure research; no payment integration claimed.
-- **[Free Software, Free Culture and Libre Infrastructure](https://github.com/donfelohke/feloh-corpus/pull/207)** — shared research programme connecting software freedom, cultural rights, GNU practice and collaborative infrastructure; proposed, not adopted policy.
-- **[Kenya–Africa power, people and sovereignty](https://github.com/donfelohke/feloh-corpus/pull/194)** — active research update, subject to review.
-- **[Agenda 2063, EAC/Jumuiya and CARICOM](https://github.com/donfelohke/feloh-corpus/pull/191)** — initial comparative research dossier, subject to review.
+- **[Free Software, Free Culture and Libre Infrastructure](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-FREE-SOFTWARE-FREE-CULTURE-AND-LIBRE-INFRASTRUCTURE-RESEARCH-PROGRAMME-2026-12-24.md)** — shared research programme connecting software freedom, cultural rights, GNU practice and collaborative infrastructure; proposed, not adopted policy.
+- **[Kenya–Africa power, people and sovereignty](https://github.com/donfelohke/feloh-corpus/blob/main/docs/KENYA-AFRICA-POWER-PEOPLE-SOVEREIGNTY-RESEARCH-UPDATE-2026-12-23.md)** — active research update, subject to review.
+- **[Agenda 2063, EAC/Jumuiya and CARICOM](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md)** — initial comparative research dossier, subject to review.
 
 ## How I work
 
