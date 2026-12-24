@@ -44,6 +44,8 @@ These links lead to inspectable source records. Their status is stated explicitl
 - **[FELOH Master Systems & Research Synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-MASTER-SYSTEMS-AND-RESEARCH-SYNTHESIS-2026-12-24.md)** — cross-project architecture and research status for WARENA, IKAI, GENJE, NAKEBUSEN and the shared Corpus; working synthesis, not an implementation claim.
 - **[Movement + Compute Research Atlas](https://github.com/donfelohke/WARENA/blob/main/docs/research/MOVEMENT-AND-COMPUTE-FOUNDATIONS-RESEARCH-ATLAS-2026-12-24.md)** — foundations and research map for movement notation, data, computational movement and African Movement Computing.
 - **[KineKit Workbench Architecture](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-KINEKIT-TOOLKIT-AND-WORKBENCH-ARCHITECTURE-2026-12-24.md)** — proposed local-first movement research workbench; not implemented or validated.
+- **[African Digital Sovereignty Research](https://github.com/donfelohke/WARENA/pull/106)** — GNUnet/GNS, GNU Taler, PAPSS, PesaLink and Kenyan payment-infrastructure research; no payment integration claimed.
+- **[Free Software, Free Culture and Libre Infrastructure](https://github.com/donfelohke/feloh-corpus/pull/207)** — shared research programme connecting software freedom, cultural rights, GNU practice and collaborative infrastructure; proposed, not adopted policy.
 - **[Kenya–Africa power, people and sovereignty](https://github.com/donfelohke/feloh-corpus/pull/194)** — active research update, subject to review.
 - **[Agenda 2063, EAC/Jumuiya and CARICOM](https://github.com/donfelohke/feloh-corpus/pull/191)** — initial comparative research dossier, subject to review.
 
