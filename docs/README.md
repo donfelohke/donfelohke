@@ -56,3 +56,8 @@ The two Guile projects under `engstrand-config` are external technical reference
 - Asset rights and release approvals: [Gallery](https://github.com/donfelohke/Gallery).
 
 Do not copy specialist facts into the profile without checking their current owning source. A public profile link does not imply that a project is released, deployed or commercially available.
+
+
+## Portfolio research reconciliation · 24 December 2026
+
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/pull/216) — shared evidence update, eight-repository authority map, current PR inventory and dependency-ordered integration gates. Use this register for the current cross-project research and integration snapshot. Profile claims must remain consistent with specialist ownership and must not imply that a research programme is a released product or deployed service.
