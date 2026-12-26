@@ -35,6 +35,12 @@ Supporting repositories:
 
 These are inspectable records, not a claim that every research programme is a shipped product.
 
+### Verified implementation
+
+- **[MAVERIK Archive Metadata Auditor](https://github.com/donfelohke/WARENA/blob/main/prototypes/maverik-historical/tools/maverik-source-audit.py)** — *IMPLEMENTED · READ-ONLY TOOL · SYNTHETIC-FIXTURE TESTS PASS.* A Python-standard-library archive inventory tool that reports SHA-256 and member metadata without extraction or execution. Its tests use synthetic archives; no original GNU/MAVERIK source has been authenticated or executed. [Engineering case study](https://github.com/donfelohke/WARENA/blob/main/docs/case-studies/MAVERIK-ARCHIVE-METADATA-AUDITOR-CASE-STUDY-2026-12-26.md) · [Regression tests](https://github.com/donfelohke/WARENA/blob/main/tests/test_maverik_source_audit.py).
+
+### Research and proposed work
+
 1. **[The Land Before Kenya](https://github.com/donfelohke/feloh-corpus/blob/main/docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md)**  
    *RESEARCH · WORKING SYNTHESIS* — a living historical framework examining peoples, knowledge, technologies, trade and institutions in the lands now called Kenya within wider African and Indian Ocean histories.
 
