@@ -4,7 +4,7 @@
 **Authority:** FELOH Corpus shared communication doctrine; this repository owns the founder profile's public presentation, while specialist repositories own their facts, implementation and evidence.  
 **Status:** Application standard; profile copy changes require source verification and review.
 
-Canonical standard: [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md).
+Canonical standard: [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/docs/communication-design-doctrine-2026-12-27/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md).
 
 ## Position
 
