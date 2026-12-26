@@ -15,6 +15,8 @@ I work across community-based physical care, sovereign systems engineering, comp
 
 [**NAKEBUSEN · LOCS · ELDORET, KENYA**](https://donfelohke.github.io/) — service menu, published prices, directions and direct customer enquiries, alongside the wider FELOH portfolio.
 
+[**FELOH Research Atlas**](https://donfelohke.github.io/research.html) — dedicated source-linked entry to **BEFORE AFRICA · AFRICA TODAY · BECOMING AFRICA**. A research index, not a claim that every programme is complete.
+
 ## The practices
 
 | Expression | Practice | What the work contains |
@@ -81,7 +83,7 @@ These are inspectable records, not a claim that every research programme is a sh
 - **Authority:** keep enterprise, engineering, research, creative work and asset governance in their proper homes.
 - **Human agency:** preserve consent, authorship, privacy and accountable decisions.
 
-**NAKEBUSEN** owns its customer relationships and transactions. **WARENA** engineers. **IKAI** researches. **GENJE** expresses. **The Corpus** governs shared records. **Gallery** governs asset permissions. Voluntary support for independent works remains separate from service payments.
+**NAKEBUSEN** owns its customer relationships and transactions. **WARENA** engineers. **IKAI** researches. **GENJE** expresses. **The Corpus** governs shared records. **Gallery** governs asset permissions. Independent-work correspondence is non-financial. **ONLY NAKEBUSEN TRANSACTS commercially.**
 
 ## Engineering in the open
 
