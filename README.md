@@ -53,15 +53,15 @@ These are inspectable records, not a claim that every research programme is a sh
 4. **[GENJE Movement Notation & Interoperability](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md)**  
    *PROPOSED · VALIDATION PROTOCOL* — distinguishes choreography, notation, observation, sensing, animation and event timelines. No completed parser or benchmark is claimed.
 
-5. **[IKAI Mirror M1 Engineering Validation](https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md)**  
-   *RESEARCH · WORK IN PROGRESS* — reflective-computing engineering questions and validation work; not a released product.
+5. **[IKAI Compute Mirror — Master Research Dossier](https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-COMPUTE-MIRROR-MASTER-RESEARCH-2026-12-26.md)**  
+   *RESEARCH · WORK IN PROGRESS* — passive-first CLASSIC / ± DIGITAL / LIGHT OUT doctrine, three optical-output architectures and proposed bench experiments; no assembled prototype or validated pipeline is claimed.
 
 <details>
 <summary>More research and programme records</summary>
 
 - [WARENA XR & Spatial Computing](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md) — architecture research; no device qualification or deployment claimed.
 - [FELOH Master Systems & Research Synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-MASTER-SYSTEMS-AND-RESEARCH-SYNTHESIS-2026-12-24.md) — cross-project architecture and research status; working synthesis, not an implementation claim.
-- [African Digital Sovereignty Research](https://github.com/donfelohke/WARENA/pull/106) — GNUnet/GNS, GNU Taler, PAPSS, PesaLink and Kenyan payment-infrastructure research; no payment integration claimed.
+- [African Digital Sovereignty Research](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-AFRICAN-DIGITAL-SOVEREIGNTY-GNUNET-TALER-AND-ALTERNATIVES-2026-12-24.md) — GNUnet/GNS, GNU Taler, PAPSS, PesaLink and community-network research; no payment integration claimed.
 - [Free Software, Free Culture and Libre Infrastructure](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-FREE-SOFTWARE-FREE-CULTURE-AND-LIBRE-INFRASTRUCTURE-RESEARCH-PROGRAMME-2026-12-24.md) — research programme connecting software freedom, cultural rights, GNU practice and collaborative infrastructure; proposed, not adopted policy.
 - [Kenya–Africa power, people and sovereignty](https://github.com/donfelohke/feloh-corpus/blob/main/docs/KENYA-AFRICA-POWER-PEOPLE-SOVEREIGNTY-RESEARCH-UPDATE-2026-12-23.md) — active research update, subject to review.
 - [Agenda 2063, EAC/Jumuiya and CARICOM](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md) — initial comparative research dossier, subject to review.
