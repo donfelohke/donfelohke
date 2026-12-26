@@ -4,7 +4,7 @@
 
 ## Communication doctrine and local application · 27 December 2026
 
-- [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — shared framework for Designcopy, Techcopy, technical communication, Adcopy, UX microcopy and research communication; content/audience/voice, outcome → mechanism → evidence, maturity, accessibility and quality gates. Owner-directed working standard; formal Corpus ratification pending.
+- [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/docs/communication-design-doctrine-2026-12-27/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — shared framework for Designcopy, Techcopy, technical communication, Adcopy, UX microcopy and research communication; content/audience/voice, outcome → mechanism → evidence, maturity, accessibility and quality gates. Owner-directed working standard; formal Corpus ratification pending.
 - [Founder Profile Communication Doctrine Application](COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md) — applies the shared standard to profile positioning, practice hierarchy, source-linked work and maturity claims.
 - Existing dated copy and portfolio records remain available as source history; the shared doctrine does not replace specialist facts or silently ratify proposals.
 ## Current portfolio authority
