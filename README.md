@@ -1,13 +1,13 @@
 # F3L0H 🇰🇪
 
 **@donfelohke · #HisGenjeness**  
-Founder · CTO · Loctician · Creative Technologist
+Author · Practitioner
 
 **GRACE · GRIT · GLORY**  
 **NAKEBUSEN · WARENA POWERED**  
 **GENJE ZA WARENA**
 
-I work across three distinct practices: loc care, libre-first systems engineering, and Genge-rooted creative expression. The work is documented through specialist repositories, source records and explicit maturity labels.
+I work across community-based physical care, sovereign systems engineering, computational movement research and African-centred commentary. These connected pursuits take distinct forms in loc care, technical infrastructure and Genge-rooted creative practice. The work is documented through specialist repositories, source records and explicit maturity labels.
 
 **Start with the work. Follow the evidence.**
 
@@ -89,6 +89,7 @@ Repository documentation distinguishes upstream work, local changes, research, i
 
 ## Portfolio standards
 
+- [FELOH 347-Question Architecture Consolidation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — shared discovery baseline for identity, research, technical foundations, sovereignty and governance; working architecture, not a ratified charter or implementation claim.
 - [Portfolio system and public presentation](docs/PORTFOLIO-SYSTEM-AND-PUBLIC-PRESENTATION-2026-12-21.md) — ownership, audience journeys, maturity and evidence rules.
 - [Portfolio operating guide](docs/PORTFOLIO-OPERATING-GUIDE.md) — review procedure and authority boundaries.
 - [Current portfolio review](docs/PORTFOLIO-REVIEW-2026-12-21.md) — dated inventory, alignment findings and release gates.
