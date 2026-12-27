@@ -1,7 +1,7 @@
 # F3L0H 🇰🇪
 
 **@donfelohke · #HisGenjeness**  
-Author · Practitioner
+Author · Practitioner · Founder
 
 **GRACE · GRIT · GLORY**  
 **NAKEBUSEN · WARENA POWERED**  
@@ -97,6 +97,7 @@ Repository documentation distinguishes upstream work, local changes, research, i
 ## Portfolio standards
 
 - [FELOH 347-Question Architecture Consolidation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — shared discovery baseline for identity, research, technical foundations, sovereignty and governance; working architecture, not a ratified charter or implementation claim.
+- [GitHub Ecosystem Transformation Execution Record](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-TRANSFORMATION-EXECUTION-2026-12-27.md) — dated record of the first authorised implementation tranche (licence baseline and communication standards location).
 - [Portfolio system and public presentation](docs/PORTFOLIO-SYSTEM-AND-PUBLIC-PRESENTATION-2026-12-21.md) — ownership, audience journeys, maturity and evidence rules.
 - [Portfolio operating guide](docs/PORTFOLIO-OPERATING-GUIDE.md) — review procedure and authority boundaries.
 - [Current portfolio review](docs/PORTFOLIO-REVIEW-2026-12-21.md) — dated inventory, alignment findings and release gates.
