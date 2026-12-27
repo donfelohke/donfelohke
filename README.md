@@ -124,4 +124,4 @@ For loc-care enquiries, use the service and contact route on the [NAKEBUSEN webs
 
 ## Communication standard
 
-This profile applies the [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) through its [local communication application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md). The profile is an orientation layer; specialist repositories remain authoritative for their facts, work and evidence. See the [documentation index](docs/README.md).
+This profile applies the [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) through its [local communication application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md). The profile is an orientation layer; specialist repositories remain authoritative for their facts, work and evidence. See the [documentation index](docs/README.md).
