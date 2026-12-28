@@ -105,7 +105,7 @@ Repository documentation distinguishes upstream work, local changes, research, i
 - [Canonical identity record](FELOH-CANONICAL-IDENTITY-2026-11-27.md) — authored identity and terminology.
 - [Quality and assurance review](docs/QUALITY-AND-ASSURANCE-2026-12-03.md) — dated quality baseline.
 - [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — active shared editorial baseline.
-- [Proposed Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — practical production guidance; proposed; non-binding until separately ratified.
+- [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — practical production guidance; owner-approved working standard; see the consolidated system in FELOH Corpus.
 - [Public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) — customer journey and portfolio presentation.
 
 ## Connect
@@ -130,3 +130,8 @@ This profile applies the [FELOH Communication & Design Doctrine](https://github.
 ## SHOW, DON'T TELL — evidence in practice
 
 The profile presents authored work through direct links to source repositories, dated records and explicit maturity labels. Claims about implementation, deployment, research findings or public outcomes must link to inspectable evidence. The profile is an index, not a substitute for specialist records.
+
+
+## SHOW, DON'T TELL — owner-approved communication system
+
+[FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) governs Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creativecopy and Researchcopy across the portfolio. Apply outcome → mechanism → evidence → boundary → next action. Demonstrate real work, interfaces, service terms, source records and validation; label research and proposals honestly. This repository remains authoritative for its specialist facts, evidence and release status.
