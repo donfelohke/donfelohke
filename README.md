@@ -21,14 +21,14 @@ I work across community-based physical care, sovereign systems engineering, comp
 
 | Expression | Practice | What the work contains |
 |---|---|---|
-| **GRACE** | [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) | Loc care, craft, heritage and enterprise. Current operating base: Eldoret, Kenya. |
-| **GRIT** | [WARENA](https://github.com/donfelohke/WARENA) | GNU/Linux and interoperable systems engineering, infrastructure, reproducibility and user control. |
-| **GLORY** | [GENJE](https://github.com/donfelohke/Genje) | Genge-rooted sound, Benga research, livecoding, choreography, movement and performance. |
+| **GRACE** | [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | Loc care, craft, heritage and enterprise. Current operating base: Eldoret, Kenya. |
+| **GRIT** | [WARENA](https://github.com/donfelohke/WARENA-Digital) | GNU/Linux and interoperable systems engineering, infrastructure, reproducibility and user control. |
+| **GLORY** | [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) | Genge-rooted sound, Benga research, livecoding, choreography, movement and performance. |
 
 Supporting repositories:
 
-- [IKAI](https://github.com/donfelohke/Ikai) — reflective-computing research; work in progress, not a released product.
-- [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared terminology, evidence, provenance, governance and cross-project navigation.
+- [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research; work in progress, not a released product.
+- [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared terminology, evidence, provenance, governance and cross-project navigation.
 - [Gallery](https://github.com/donfelohke/Gallery) — asset rights, consent, attribution and publication approval.
 
 **FELOH is the human founder, author and decision-maker.** The practices have distinct purposes and authorities. **ONLY NAKEBUSEN TRANSACTS commercially.**
@@ -39,39 +39,39 @@ These are inspectable records, not a claim that every research programme is a sh
 
 ### Verified implementation
 
-- **[MAVERIK Archive Metadata Auditor](https://github.com/donfelohke/WARENA/blob/main/prototypes/maverik-historical/tools/maverik-source-audit.py)** — *IMPLEMENTED · READ-ONLY TOOL · SYNTHETIC-FIXTURE TESTS PASS.* A Python-standard-library archive inventory tool that reports SHA-256 and member metadata without extraction or execution. Its tests use synthetic archives; no original GNU/MAVERIK source has been authenticated or executed. [Engineering case study](https://github.com/donfelohke/WARENA/blob/main/docs/case-studies/MAVERIK-ARCHIVE-METADATA-AUDITOR-CASE-STUDY-2026-12-26.md) · [Regression tests](https://github.com/donfelohke/WARENA/blob/main/tests/test_maverik_source_audit.py).
+- **[MAVERIK Archive Metadata Auditor](https://github.com/donfelohke/WARENA-Digital/blob/main/prototypes/maverik-historical/tools/maverik-source-audit.py)** — *IMPLEMENTED · READ-ONLY TOOL · SYNTHETIC-FIXTURE TESTS PASS.* A Python-standard-library archive inventory tool that reports SHA-256 and member metadata without extraction or execution. Its tests use synthetic archives; no original GNU/MAVERIK source has been authenticated or executed. [Engineering case study](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/case-studies/MAVERIK-ARCHIVE-METADATA-AUDITOR-CASE-STUDY-2026-12-26.md) · [Regression tests](https://github.com/donfelohke/WARENA-Digital/blob/main/tests/test_maverik_source_audit.py).
 
 ### Research and proposed work
 
-1. **[The Land Before Kenya](https://github.com/donfelohke/feloh-corpus/blob/main/docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md)**  
+1. **[The Land Before Kenya](https://github.com/donfelohke/Black-Afrika/blob/main/docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md)**  
    *RESEARCH · WORKING SYNTHESIS* — a living historical framework examining peoples, knowledge, technologies, trade and institutions in the lands now called Kenya within wider African and Indian Ocean histories.
 
-2. **[Movement + Compute Research Atlas](https://github.com/donfelohke/WARENA/blob/main/docs/research/MOVEMENT-AND-COMPUTE-FOUNDATIONS-RESEARCH-ATLAS-2026-12-24.md)**  
+2. **[Movement + Compute Research Atlas](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/research/MOVEMENT-AND-COMPUTE-FOUNDATIONS-RESEARCH-ATLAS-2026-12-24.md)**  
    *RESEARCH · PROGRAMME BASELINE* — foundations and workstreams for movement notation, movement data, computational movement and African Movement Computing.
 
-3. **[KineKit Workbench Architecture](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-KINEKIT-TOOLKIT-AND-WORKBENCH-ARCHITECTURE-2026-12-24.md)**  
+3. **[KineKit Workbench Architecture](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/research/WARENA-KINEKIT-TOOLKIT-AND-WORKBENCH-ARCHITECTURE-2026-12-24.md)**  
    *PROPOSED · NOT IMPLEMENTED* — a local-first movement research workbench architecture. Working title only; no implementation or name clearance is claimed.
 
-4. **[GENJE Movement Notation & Interoperability](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md)**  
+4. **[GENJE Movement Notation & Interoperability](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md)**  
    *PROPOSED · VALIDATION PROTOCOL* — distinguishes choreography, notation, observation, sensing, animation and event timelines. No completed parser or benchmark is claimed.
 
-5. **[IKAI Compute Mirror — Master Research Dossier](https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-COMPUTE-MIRROR-MASTER-RESEARCH-2026-12-26.md)**  
+5. **[IKAI Compute Mirror — Master Research Dossier](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/IKAI-COMPUTE-MIRROR-MASTER-RESEARCH-2026-12-26.md)**  
    *RESEARCH · WORK IN PROGRESS* — passive-first CLASSIC / ± DIGITAL / LIGHT OUT doctrine, three optical-output architectures and proposed bench experiments; no assembled prototype or validated pipeline is claimed.
 
 <details>
 <summary>More research and programme records</summary>
 
-- [WARENA XR & Spatial Computing](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md) — architecture research; no device qualification or deployment claimed.
-- [FELOH Master Systems & Research Synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-MASTER-SYSTEMS-AND-RESEARCH-SYNTHESIS-2026-12-24.md) — cross-project architecture and research status; working synthesis, not an implementation claim.
-- [African Digital Sovereignty Research](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-AFRICAN-DIGITAL-SOVEREIGNTY-GNUNET-TALER-AND-ALTERNATIVES-2026-12-24.md) — GNUnet/GNS, GNU Taler, PAPSS, PesaLink and community-network research; no payment integration claimed.
-- [Free Software, Free Culture and Libre Infrastructure](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-FREE-SOFTWARE-FREE-CULTURE-AND-LIBRE-INFRASTRUCTURE-RESEARCH-PROGRAMME-2026-12-24.md) — research programme connecting software freedom, cultural rights, GNU practice and collaborative infrastructure; proposed, not adopted policy.
-- [Kenya–Africa power, people and sovereignty](https://github.com/donfelohke/feloh-corpus/blob/main/docs/KENYA-AFRICA-POWER-PEOPLE-SOVEREIGNTY-RESEARCH-UPDATE-2026-12-23.md) — active research update, subject to review.
-- [African Union Institutional Capacity](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/AFRICAN-UNION-INSTITUTIONAL-CAPACITY-KNOWLEDGE-FINANCING-YOUTH-INDUSTRIALISATION-2026-12-26.md) — source-bounded research on continental research financing, youth-organisation capacity, intellectual cooperation and productive transformation; proposals remain distinct from existing mandates and implementation evidence.
-- [Africa and the Future International Order](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/AFRICA-AND-THE-INTERNATIONAL-ORDER-UN-PARTNERSHIP-REPRESENTATION-SOVEREIGNTY-2026-12-26.md) — African representation, UN reform, Resolution 2719, development finance and partnership; attributed commentary is not treated as an official UN/AU position.
-- [Johannesburg Declaration and AU–REC Governance](https://github.com/donfelohke/feloh-corpus/blob/main/docs/JOHANNESBURG-DECLARATION-AND-AU-RECS-GOVERNANCE-RESEARCH-2026-12-24.md) — symposium and institutional context; the announced Declaration's primary text and adoption status remain unverified.
-- [Africa 2026 — East Africa Country Evidence](https://github.com/donfelohke/feloh-corpus/blob/main/docs/world-africa-today/AFRICA-2026-EAST-AFRICA-COUNTRY-EVIDENCE-2026-12-24.md) — initial Kenya and Uganda evidence batch; not a complete regional survey.
-- [D-60 Epistemic Sovereignty](https://github.com/donfelohke/feloh-corpus/blob/main/docs/EPISTEMIC-SOVEREIGNTY-COLONIAL-KNOWLEDGE-HIERARCHIES-AFRICAN-INTELLECTUAL-TRADITIONS-2026-12-25.md) — initial source-bounded synthesis; archival, statutory and community-led research remain open.
-- [Agenda 2063, EAC/Jumuiya and CARICOM](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md) — initial comparative research dossier, subject to review.
+- [WARENA XR & Spatial Computing](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/research/WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md) — architecture research; no device qualification or deployment claimed.
+- [FELOH Master Systems & Research Synthesis](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-MASTER-SYSTEMS-AND-RESEARCH-SYNTHESIS-2026-12-24.md) — cross-project architecture and research status; working synthesis, not an implementation claim.
+- [African Digital Sovereignty Research](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/research/WARENA-AFRICAN-DIGITAL-SOVEREIGNTY-GNUNET-TALER-AND-ALTERNATIVES-2026-12-24.md) — GNUnet/GNS, GNU Taler, PAPSS, PesaLink and community-network research; no payment integration claimed.
+- [Free Software, Free Culture and Libre Infrastructure](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-FREE-SOFTWARE-FREE-CULTURE-AND-LIBRE-INFRASTRUCTURE-RESEARCH-PROGRAMME-2026-12-24.md) — research programme connecting software freedom, cultural rights, GNU practice and collaborative infrastructure; proposed, not adopted policy.
+- [Kenya–Africa power, people and sovereignty](https://github.com/donfelohke/Black-Afrika/blob/main/docs/KENYA-AFRICA-POWER-PEOPLE-SOVEREIGNTY-RESEARCH-UPDATE-2026-12-23.md) — active research update, subject to review.
+- [African Union Institutional Capacity](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/AFRICAN-UNION-INSTITUTIONAL-CAPACITY-KNOWLEDGE-FINANCING-YOUTH-INDUSTRIALISATION-2026-12-26.md) — source-bounded research on continental research financing, youth-organisation capacity, intellectual cooperation and productive transformation; proposals remain distinct from existing mandates and implementation evidence.
+- [Africa and the Future International Order](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/AFRICA-AND-THE-INTERNATIONAL-ORDER-UN-PARTNERSHIP-REPRESENTATION-SOVEREIGNTY-2026-12-26.md) — African representation, UN reform, Resolution 2719, development finance and partnership; attributed commentary is not treated as an official UN/AU position.
+- [Johannesburg Declaration and AU–REC Governance](https://github.com/donfelohke/Black-Afrika/blob/main/docs/JOHANNESBURG-DECLARATION-AND-AU-RECS-GOVERNANCE-RESEARCH-2026-12-24.md) — symposium and institutional context; the announced Declaration's primary text and adoption status remain unverified.
+- [Africa 2026 — East Africa Country Evidence](https://github.com/donfelohke/Black-Afrika/blob/main/docs/world-africa-today/AFRICA-2026-EAST-AFRICA-COUNTRY-EVIDENCE-2026-12-24.md) — initial Kenya and Uganda evidence batch; not a complete regional survey.
+- [D-60 Epistemic Sovereignty](https://github.com/donfelohke/Black-Afrika/blob/main/docs/EPISTEMIC-SOVEREIGNTY-COLONIAL-KNOWLEDGE-HIERARCHIES-AFRICAN-INTELLECTUAL-TRADITIONS-2026-12-25.md) — initial source-bounded synthesis; archival, statutory and community-led research remain open.
+- [Agenda 2063, EAC/Jumuiya and CARICOM](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md) — initial comparative research dossier, subject to review.
 
 </details>
 
@@ -96,16 +96,16 @@ Repository documentation distinguishes upstream work, local changes, research, i
 
 ## Portfolio standards
 
-- [FELOH 347-Question Architecture Consolidation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — shared discovery baseline for identity, research, technical foundations, sovereignty and governance; working architecture, not a ratified charter or implementation claim.
-- [GitHub Ecosystem Transformation Execution Record](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-TRANSFORMATION-EXECUTION-2026-12-27.md) — dated record of the first authorised implementation tranche (licence baseline and communication standards location).
+- [FELOH 347-Question Architecture Consolidation](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — shared discovery baseline for identity, research, technical foundations, sovereignty and governance; working architecture, not a ratified charter or implementation claim.
+- [GitHub Ecosystem Transformation Execution Record](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-GITHUB-TRANSFORMATION-EXECUTION-2026-12-27.md) — dated record of the first authorised implementation tranche (licence baseline and communication standards location).
 - [Portfolio system and public presentation](docs/PORTFOLIO-SYSTEM-AND-PUBLIC-PRESENTATION-2026-12-21.md) — ownership, audience journeys, maturity and evidence rules.
 - [Portfolio operating guide](docs/PORTFOLIO-OPERATING-GUIDE.md) — review procedure and authority boundaries.
 - [Current portfolio review](docs/PORTFOLIO-REVIEW-2026-12-21.md) — dated inventory, alignment findings and release gates.
 - [Documentation index](docs/README.md) — profile governance, research and maintenance.
 - [Canonical identity record](FELOH-CANONICAL-IDENTITY-2026-11-27.md) — authored identity and terminology.
 - [Quality and assurance review](docs/QUALITY-AND-ASSURANCE-2026-12-03.md) — dated quality baseline.
-- [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — active shared editorial baseline.
-- [Proposed Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — practical production guidance; proposed; non-binding until separately ratified.
+- [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — active shared editorial baseline.
+- [Proposed Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — practical production guidance; proposed; non-binding until separately ratified.
 - [Public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) — customer journey and portfolio presentation.
 
 ## Connect
@@ -124,4 +124,9 @@ For loc-care enquiries, use the service and contact route on the [NAKEBUSEN webs
 
 ## Communication standard
 
-This profile applies the [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) through its [local communication application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md). The profile is an orientation layer; specialist repositories remain authoritative for their facts, work and evidence. See the [documentation index](docs/README.md).
+This profile applies the [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) through its [local communication application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md). The profile is an orientation layer; specialist repositories remain authoritative for their facts, work and evidence. See the [documentation index](docs/README.md).
+
+
+## SHOW, DON'T TELL
+
+This repository applies the FELOH six-discipline system: **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY**. The shared standard is [FELOH — SHOW, DON'T TELL](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md); this repository's [local application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) defines its channel-specific requirements. Use **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION** and keep specialist facts authoritative.
