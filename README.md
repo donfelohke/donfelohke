@@ -1,15 +1,17 @@
 # F3L0H 🇰🇪
 
-**@donfelohke · #HisGenjeness**  
-Author · Practitioner · Founder
+**Founder · CTO · Loctician · Creative Technologist**  
+**@donfelohke · #HisGenjeness**
 
 **GRACE · GRIT · GLORY**  
 **NAKEBUSEN · WARENA POWERED**  
 **GENJE ZA WARENA**
 
-I work across community-based physical care, sovereign systems engineering, computational movement research and African-centred commentary. These connected pursuits take distinct forms in loc care, technical infrastructure and Genge-rooted creative practice. The work is documented through specialist repositories, source records and explicit maturity labels.
+I build and practise across loc care, GNU/Linux and libre systems engineering, reflective-computing research, and Genge-rooted digital arts. The work connects physical craft, sovereign technology and creative expression without collapsing their distinct purposes.
 
-**Start with the work. Follow the evidence.**
+**SHOW, DON'T TELL.** Explore the work, inspect the source, test the claims.
+
+**ROOTED · SOVEREIGN · OPEN**
 
 ## Public front door
 
@@ -77,11 +79,30 @@ These are inspectable records, not a claim that every research programme is a sh
 
 ## How I work
 
-- **Freedom:** libre-first, local-first and interoperable; avoid unnecessary lock-in.
-- **Craft:** reuse mature work, adapt carefully and credit upstream authors.
-- **Evidence:** distinguish source, interpretation, proposal, implementation, validation and unknown.
+- **Freedom:** libre-first, local-first, reproducible and interoperable; avoid unnecessary lock-in.
+- **Craft:** reuse mature work, adapt carefully and credit upstream authors. Do not recreate wheels without a reason.
+- **Evidence:** distinguish source, interpretation, proposal, implementation, validation, deployment and unknown.
 - **Authority:** keep enterprise, engineering, research, creative work and asset governance in their proper homes.
 - **Human agency:** preserve consent, authorship, privacy and accountable decisions.
+
+## SHOW, DON'T TELL · communication system
+
+One editorial standard across six connected copy disciplines:
+
+| Discipline | What it must demonstrate |
+|---|---|
+| **Designcopy** | Hierarchy, affordances, accessibility, states and purposeful interaction. |
+| **Techcopy** | Architecture, mechanisms, reproducibility, tests, operational value and limits. |
+| **Webcopy** | Audience, page purpose, navigation, evidence, decision points and next action. |
+| **Adcopy** | A truthful offer, relevant need, substantiated proof and clear response path. |
+| **Brandcopy** | Identity expressed through real conduct, distinctions, craft and accountability. |
+| **Creative copy** | Authored sound, code, movement and performance with context, credits and provenance. |
+
+Technical communication, UX microcopy and research communication remain cross-cutting modes.
+
+**Production sequence:** outcome → mechanism → evidence → boundary → next action.
+
+No invented testimonials, inflated maturity, fabricated outcomes, unverified cultural claims or implied product releases. Research is labelled research; proposals are labelled proposals; implementation claims link to inspectable work.
 
 **NAKEBUSEN** owns its customer relationships and transactions. **WARENA** engineers. **IKAI** researches. **GENJE** expresses. **The Corpus** governs shared records. **Gallery** governs asset permissions. Independent-work correspondence is non-financial. **ONLY NAKEBUSEN TRANSACTS commercially.**
 
@@ -123,16 +144,13 @@ For loc-care enquiries, use the service and contact route on the [NAKEBUSEN webs
 **GRACE · GRIT · GLORY · GENJE ZA WARENA**  
 **BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.**
 
-## Communication standard
+## Profile governance
 
-This profile applies the [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) through its [local communication application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md). The profile is an orientation layer; specialist repositories remain authoritative for their facts, work and evidence. See the [documentation index](docs/README.md).
+This profile is the public orientation layer—not a substitute for specialist records. The specialist repositories remain authoritative for their own facts, implementation, research, creative work and release status.
 
+- [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md)
+- [SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md)
+- [Local communication application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md)
+- [Documentation index](docs/README.md)
 
-## SHOW, DON'T TELL — evidence in practice
-
-The profile presents authored work through direct links to source repositories, dated records and explicit maturity labels. Claims about implementation, deployment, research findings or public outcomes must link to inspectable evidence. The profile is an index, not a substitute for specialist records.
-
-
-## SHOW, DON'T TELL — owner-approved communication system
-
-[FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) governs Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creativecopy and Researchcopy across the portfolio. Apply outcome → mechanism → evidence → boundary → next action. Demonstrate real work, interfaces, service terms, source records and validation; label research and proposals honestly. This repository remains authoritative for its specialist facts, evidence and release status.
+**Outcome → mechanism → evidence → boundary → next action.**
