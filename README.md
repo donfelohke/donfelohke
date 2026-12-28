@@ -1,13 +1,15 @@
 # F3L0H 🇰🇪
 
 **@donfelohke · #HisGenjeness**  
-Author · Practitioner · Founder
+**Founder · CTO · Loctician · Creative Technologist**
+
+**NAKEBUSEN · WARENA | GNU/Linux · Libre Software · Reproducible Systems | GENJE**
 
 **GRACE · GRIT · GLORY**  
 **NAKEBUSEN · WARENA POWERED**  
 **GENJE ZA WARENA**
 
-I work across community-based physical care, sovereign systems engineering, computational movement research and African-centred commentary. These connected pursuits take distinct forms in loc care, technical infrastructure and Genge-rooted creative practice. The work is documented through specialist repositories, source records and explicit maturity labels.
+I work across community-based loc care, sovereign systems engineering, reflective-computing research and Genge-rooted creative technology. The practices are distinct, connected by a commitment to craft, freedom, evidence and human agency. The work is documented through specialist repositories, inspectable artefacts and explicit maturity labels.
 
 **Start with the work. Follow the evidence.**
 
@@ -122,11 +124,15 @@ For loc-care enquiries, use the service and contact route on the [NAKEBUSEN webs
 **GRACE · GRIT · GLORY · GENJE ZA WARENA**  
 **BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.**
 
-## Communication standard
 
-This profile applies the [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) through its [local communication application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md). The profile is an orientation layer; specialist repositories remain authoritative for their facts, work and evidence. See the [documentation index](docs/README.md).
+## Communication and production standard
 
+**SHOW, DON'T TELL. PROVE, DON'T PROMISE. MAKE THE NEXT STEP CLEAR.**
 
-## SHOW, DON'T TELL
+This profile applies six connected disciplines: **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY**. Technical communication, UX microcopy and research communication support all six. Every material narrative follows **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION**.
 
-This repository applies the FELOH six-discipline system: **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY**. The shared standard is [FELOH — SHOW, DON'T TELL](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md); this repository's [local application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) defines its channel-specific requirements. Use **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION** and keep specialist facts authoritative.
+- [FELOH SHOW, DON'T TELL system](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md) — shared production standard.
+- [Portfolio integration architecture](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-INTEGRATION-ARCHITECTURE-2026-12-29.md) — repository roles, audience routing and source-of-truth boundaries.
+- [Profile-specific application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) — project selection, identity, evidence and audience routing.
+
+The profile is an orientation layer, not the authority for specialist facts. NAKEBUSEN owns customer services and transactions; WARENA owns engineering evidence; IKAI owns research evidence; GENJE owns creative authorship; FELOH Corpus owns shared doctrine; Gallery owns asset governance. **ONLY NAKEBUSEN TRANSACTS.**
