@@ -154,3 +154,16 @@ This profile is the public orientation layer—not a substitute for specialist r
 - [Documentation index](docs/README.md)
 
 **Outcome → mechanism → evidence → boundary → next action.**
+
+
+## Communication and production standard
+
+**SHOW, DON'T TELL. PROVE, DON'T PROMISE. MAKE THE NEXT STEP CLEAR.**
+
+This profile applies six connected disciplines: **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY**. Technical communication, UX microcopy and research communication support all six. Every material narrative follows **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION**.
+
+- [FELOH SHOW, DON'T TELL system](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md) — shared production standard.
+- [Portfolio integration architecture](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-INTEGRATION-ARCHITECTURE-2026-12-29.md) — repository roles, audience routing and source-of-truth boundaries.
+- [Profile-specific application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) — project selection, identity, evidence and audience routing.
+
+The profile is an orientation layer, not the authority for specialist facts. NAKEBUSEN owns customer services and transactions; WARENA owns engineering evidence; IKAI owns research evidence; GENJE owns creative authorship; FELOH Corpus owns shared doctrine; Gallery owns asset governance. **ONLY NAKEBUSEN TRANSACTS.**
