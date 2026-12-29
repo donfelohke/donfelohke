@@ -1,5 +1,9 @@
 # Profile repository — documentation index
 
+## Canonical identity
+
+- [FELOH Identity Consolidation — 29 December 2026](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md) — F3L0H as the single public founder identity; handle, signature, retired aliases and historical-preservation rules.
+
 ## Q347 canonical identity baseline · 26 December 2026
 
 FELOH is an independently authored, African-centred body of work, intellectual identity and evolving framework connecting disciplines, people, knowledge, technologies, institutions and productive capabilities. It is not reducible to a software portfolio, startup, commercial company, research institute or collection of unrelated repositories.
