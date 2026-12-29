@@ -171,3 +171,7 @@ This profile applies six connected disciplines: **DESIGNCOPY · TECHCOPY · WEBC
 - [Profile-specific application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) — project selection, identity, evidence and audience routing.
 
 The profile is an orientation layer, not the authority for specialist facts. NAKEBUSEN owns customer services and transactions; WARENA owns engineering evidence; IKAI owns research evidence; GENJE owns creative authorship; FELOH Corpus owns shared doctrine; Gallery owns asset governance. **ONLY NAKEBUSEN TRANSACTS.**
+
+## Shared communication and copy research
+
+The cross-project source library and method are maintained in the [FELOH Copy Research Master Bibliography](https://github.com/donfelohke/Black-Afrika/blob/bdb3733b89913c8fb9f58450b68cad9caca46f10/research/FELOH-COPY-RESEARCH-MASTER-BIBLIOGRAPHY-2026-12-29.md). **Research focus for this repository:** Founder BRANDCOPY and WEBCOPY research: documented authorship, public positioning, portfolio evidence, professional identity and source-linked work. Copy research informs BRANDCOPY, DESIGNCOPY, TECHCOPY, WEBCOPY, ADCOPY and CREATIVE COPY; Researchcopy is the cross-cutting evidence discipline. This repository remains authoritative for its own project facts, source evidence, operations and release status.
