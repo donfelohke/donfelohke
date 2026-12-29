@@ -8,6 +8,8 @@
 **Identity boundary:** The profile repository; it is not a separate practice or commercial destination.
 <!-- End canonical repository identity -->
 
+**Project overview:** [Purpose, scope, workstreams, evidence and repository boundaries](docs/PROJECT-OVERVIEW-2026-12-29.md).
+
 **GitHub About (canonical):** Founder profile and source-linked portfolio for FELOH, connecting loc-care enterprise, systems engineering, reflective-computing research and creative practice.
 
 Cross-repository naming and link authority: [Canonical Repository Identity & Reference Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md).
