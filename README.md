@@ -124,6 +124,7 @@ Repository documentation distinguishes upstream work, local changes, research, i
 - [Current portfolio review](docs/PORTFOLIO-REVIEW-2026-12-21.md) — dated inventory, alignment findings and release gates.
 - [Documentation index](docs/README.md) — profile governance, research and maintenance.
 - [SHOW, DON'T TELL application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) — portfolio voice, evidence and maturity rules.
+- [GitHub ecosystem reconciliation · 29 December 2026](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-GITHUB-ECOSYSTEM-RECONCILIATION-2026-12-29.md) — eight-repository inventory, committed README/application alignment and explicit verification boundaries.
 - [Canonical identity record](FELOH-CANONICAL-IDENTITY-2026-11-27.md) — authored identity and terminology.
 - [Quality and assurance review](docs/QUALITY-AND-ASSURANCE-2026-12-03.md) — dated quality baseline.
 - [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — active shared editorial baseline.
