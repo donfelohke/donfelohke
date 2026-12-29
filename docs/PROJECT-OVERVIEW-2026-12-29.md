@@ -41,3 +41,12 @@ Review links and project status against specialist sources before material profi
 - [Canonical dictionary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md)
 - [Portfolio integration architecture](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-INTEGRATION-ARCHITECTURE-2026-12-29.md)
 - [SHOW, DON'T TELL system](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md)
+
+## Canonical GitHub discovery metadata
+
+**Canonical repository slug:** `donfelohke` (retain this exact slug; project identity is a display identity, not a replacement repository name).  
+**GitHub About description (canonical):** Founder profile and source-linked portfolio for FELOH, connecting loc-care enterprise, systems engineering, reflective-computing research and creative practice.  
+**Recommended homepage:** https://donfelohke.github.io/  
+**Recommended GitHub topics:** `github-profile` · `founder` · `portfolio` · `personal-portfolio` · `feloh` · `creative-technology`
+
+These values are the repository's discovery metadata baseline. The description and topics must be applied in GitHub repository Settings → General; recording them here does not itself change those settings. Keep this block aligned with the canonical metadata standard in [FELOH Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md). The public website is the shared homepage and discovery front door; this repository remains authoritative for the specialist scope defined above.
