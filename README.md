@@ -7,7 +7,7 @@
 **NAKEBUSEN · WARENA POWERED**  
 **GENJE ZA WARENA**
 
-I build and practise across loc care, GNU/Linux and libre systems engineering, reflective-computing research, and Genge-rooted digital arts. The work connects physical craft, sovereign technology and creative expression without collapsing their distinct purposes.
+I am a founder, systems engineer, loctician and creative technologist working across **NAKEBUSEN — The Black Pearl**, **WARENA**, **GENJE** and **IKAI**. From considered loc care in Eldoret to reproducible GNU/Linux systems, mirror-computing research and Genge-rooted digital arts, the work connects craft, engineering and expression while keeping each practice accountable to its own purpose.
 
 **SHOW, DON'T TELL.** Explore the work, inspect the source, test the claims.
 
