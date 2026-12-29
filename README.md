@@ -1,5 +1,13 @@
 # F3L0H 🇰🇪
 
+
+<!-- Canonical repository identity -->
+**Canonical repository:** `donfelohke/donfelohke`  
+**Project identity:** F3L0H  
+**Repository function:** Founder profile and portfolio orientation  
+**Identity boundary:** The profile repository; it is not a separate practice or commercial destination.
+<!-- End canonical repository identity -->
+
 **Founder · CTO · Loctician · Creative Technologist**  
 **@donfelohke · #HisGenjeness**
 
