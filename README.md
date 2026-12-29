@@ -38,8 +38,10 @@ FELOH is an independently authored, African-centred body of work, intellectual i
 
 Cross-repository naming and link authority: [Canonical Repository Identity & Reference Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md).
 
-**Founder · CTO · Loctician · Creative Technologist**  
-**@donfelohke · #HisGenjeness**
+**F3L0H · Founder · CTO · Loctician · Creative Technologist**  
+**@donfelohke · #HisGenjeness**  
+
+F3L0H is the single public founder identity. @donfelohke is the account handle; #HisGenjeness is the expressive signature. Older public aliases are retired and consolidated under F3L0H. See the [FELOH Identity Consolidation standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md).
 
 **GRACE · GRIT · GLORY**  
 **NAKEBUSEN · WARENA POWERED**  
