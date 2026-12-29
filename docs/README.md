@@ -46,7 +46,7 @@ The current portfolio inventory contains eight repositories owned by `donfelohke
 4. [WARENA](https://github.com/donfelohke/WARENA-Digital) — engineering and infrastructure.
 5. [Genje](https://github.com/donfelohke/GENJE-Digital-Natives) — creative practice.
 6. [Ikai](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research.
-7. [feloh-corpus](https://github.com/donfelohke/Black-Afrika) — shared governance and knowledge.
+7. [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared governance and knowledge.
 8. [Gallery](https://github.com/donfelohke/Gallery) — asset rights and publication governance.
 
 The two Guile projects under `engstrand-config` are external technical references, not owned portfolio repositories. Historical ten-repository descriptions are archival and must not be used as current ownership evidence. See the [ownership and dependency audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
