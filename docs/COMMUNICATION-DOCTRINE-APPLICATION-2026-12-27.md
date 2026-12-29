@@ -29,3 +29,6 @@ Each highlighted item should identify its owning repository, purpose, maturity, 
 ## Acceptance gates
 
 Every factual claim has a current specialist source; the practice hierarchy and commercial boundary are correct; project maturity and authorship are explicit; links resolve to canonical records; no unsupported credential, performance, customer or deployment claim is made. The profile remains an orientation layer, not a duplicate of specialist documentation.
+
+
+> **Canonical doctrine link corrected 29 December 2026:** The shared standard is maintained in [Black-Afrika / FELOH Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md), not a separate feloh-corpus repository slug.
