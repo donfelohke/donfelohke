@@ -8,7 +8,7 @@ This document aligns the public website, GitHub profile and specialist repositor
 
 The public experience has two complementary jobs:
 
-1. **NAKEBUSEN conversion:** make loc-care services, fixed scope, prices, location, contact and human-confirmed booking steps immediately understandable.
+1. **NAKEBUSEN conversion:** make loc-care services, fixed scope, prices, location, contact and the human-confirmed appointment process immediately understandable.
 2. **F3L0H proof of work:** make engineering, creative practice and research inspectable through the correct specialist repository and evidence record.
 
 The website is the audience-facing front door. GitHub is the source, history, documentation and contribution layer.
@@ -33,11 +33,11 @@ The following eight repositories were visible under the `donfelohke` owner accou
 |---|---|---|
 | [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | Public website and NAKEBUSEN-first entry | Published static site; deployment and live rendering must be checked separately |
 | [donfelohke](https://github.com/donfelohke/donfelohke) | GitHub profile README and portfolio index | Profile narrative and routing |
-| [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) | Commercial loc-care practice | Current operating base: Eldoret, Kenya |
-| [WARENA](https://github.com/donfelohke/WARENA) | Engineering and infrastructure practice | Research, qualification plans and implementation only where evidenced |
-| [Genje](https://github.com/donfelohke/Genje) | Creative practice | Authored creative practice and technical research; do not invent released works |
-| [Ikai](https://github.com/donfelohke/Ikai) | Reflective-computing research | RESEARCH / WORK IN PROGRESS; not a released product |
-| [feloh-corpus](https://github.com/donfelohke/feloh-corpus) | Shared governance and knowledge corpus | Source of record for cross-project definitions and evidence |
+| [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | Commercial loc-care practice | Current operating base: Eldoret, Kenya |
+| [WARENA](https://github.com/donfelohke/WARENA-Digital) | Engineering and infrastructure practice | Research, qualification plans and implementation only where evidenced |
+| [Genje](https://github.com/donfelohke/GENJE-Digital-Natives) | Creative practice | Authored creative practice and technical research; do not invent released works |
+| [Ikai](https://github.com/donfelohke/IKAI-Reflective-Computing) | Reflective-computing research | RESEARCH / WORK IN PROGRESS; not a released product |
+| [feloh-corpus](https://github.com/donfelohke/Black-Afrika) | Shared governance and knowledge corpus | Source of record for cross-project definitions and evidence |
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset governance | Initialized governance workflow; publication requires explicit approval |
 
 ### External engineering references
@@ -96,6 +96,10 @@ Use the most precise applicable status:
 
 A repository existing does not prove a product exists. A document does not prove implementation. A passing build does not prove runtime behaviour. A successful deployment workflow does not by itself prove that the public CDN is serving the latest page. A screenshot is not a substitute for accessibility or functional testing.
 
+## Current public implementation — 29 December 2026
+
+The public site now has seven routes: Home, About, NAKEBUSEN, Practices, Work, Research and Visit. The homepage leads with **Beautiful Roots.** and a considered loc-care proposition; NAKEBUSEN retains the direct customer journey and the sole transaction boundary. The Research route is a source-linked atlas for **BEFORE AFRICA · AFRICA TODAY · BECOMING AFRICA**, with research outputs, evidence grades and contribution guidance. The implementation remains static HTML/CSS, text-first and image-free, with no frameworks, analytics, tracking, remote font CDN or booking/payment automation. The existing EN/SW toggle remains on the homepage; full Swahili parity across every new route remains a separate translation task and must not be implied.
+
 ## Repository README baseline
 
 Every specialist README should answer, near the top:
@@ -133,12 +137,12 @@ These references inform design decisions; they do not override the user's brand 
 ---
 
 **F3L0H 🇰🇪 · GRACE · GRIT · GLORY**  
-**Beautiful Roots. Sovereign Systems.**
+**Beautiful Roots. Considered Loc Care.**
 
 
 ## Public copy and presentation standard · 23 December 2026
 
-The cross-repository editorial authority is the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). It applies **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL** without collapsing the practices into one generic agency voice. Each public section must provide a distinctive signal, a plain explanation, inspectable proof, a real action and any necessary boundary.
+The cross-repository editorial authority is the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). It applies **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL** without collapsing the practices into one generic agency voice. Each public section must provide a distinctive signal, a plain explanation, inspectable proof, a real action and any necessary boundary.
 
 The [website page-by-page editorial blueprint](https://github.com/donfelohke/donfelohke.github.io/pull/353) governs the NAKEBUSEN-first conversion path and the subsequent founder portfolio journey. Specialist repositories remain authoritative for their own claims and evidence. Keep project maturity explicit; never treat repository presence, a merged pull request or passing CI as proof of a deployed product or real-world outcome.
 
