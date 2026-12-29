@@ -80,6 +80,26 @@ FELOH is an independently authored, African-centred body of work connecting rese
 
 **ONLY NAKEBUSEN TRANSACTS commercially.** Independent creative and research work retains its own authorship and authority. AI suggests; the human decides.
 
+## Canonical domain categories & statements · 02–05
+
+The following owner-supplied definitions are canonical. Preserve the category labels and statements verbatim in public and repository documentation. They are distinct from GitHub About descriptions.
+
+### 02 · WARENA-Digital
+**Engineering & Technology**  
+Reproducible systems, digital infrastructure, software engineering, computing, networking and technological sovereignty.
+
+### 03 · GENJE-Digital-Natives
+**Creative Expression**  
+Digital-native creativity, artistic exploration, cultural production, multimedia, performance and new forms of expression.
+
+### 04 · IKAI-Reflective-Computing
+**Research & Experimentation**  
+Reflective computing, exploratory research, experimental architectures, interdisciplinary inquiry and emerging computational possibilities.
+
+### 05 · NAKEBUSEN-The-Black-Pearl
+**Commercial & Cultural Expression**  
+Productive enterprise, loc culture, considered craft, commercial transactions, cultural identity and independent creative work.
+
 ## Selected work · source-linked
 
 These are inspectable records, not a claim that every research programme is a shipped product.
