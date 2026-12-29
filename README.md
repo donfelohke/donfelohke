@@ -204,3 +204,7 @@ Apply the [FELOH Ecosystem Copy, Design & Technical Alignment · 29 December 202
 ## Public website direction
 
 The [Final FELOH Public Website Proposal](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FINAL-FELOH-WEBPAGE-PROPOSAL-2026-12-29.md) sets the seven-page public experience and the relationship between NAKEBUSEN customer conversion and wider portfolio discovery. The website is the presentation layer; specialist repositories remain authoritative for their own facts and evidence.
+
+## Canonical dictionary and metadata vocabulary
+
+Use the [FELOH Canonical Dictionary & Metadata Vocabulary]( https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md ) as the shared authority for canonical names, repository identities, About descriptions, terminology, evidence and maturity labels, copy disciplines and cross-project boundaries. This README remains authoritative for this repository's specialist facts, evidence, implementation and release status.
