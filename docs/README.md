@@ -9,7 +9,7 @@
 
 ## Communication doctrine and local application · 27 December 2026
 
-- [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — shared framework for Designcopy, Techcopy, technical communication, Adcopy, UX microcopy and research communication; content/audience/voice, outcome → mechanism → evidence, maturity, accessibility and quality gates. Owner-directed working standard; formal Corpus ratification pending.
+- [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — shared framework for Designcopy, Techcopy, technical communication, Adcopy, UX microcopy and research communication; content/audience/voice, outcome → mechanism → evidence, maturity, accessibility and quality gates. Owner-directed working standard; formal Corpus ratification pending.
 - [Founder Profile Communication Doctrine Application](COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md) — applies the shared standard to profile positioning, practice hierarchy, source-linked work and maturity claims.
 - Existing dated copy and portfolio records remain available as source history; the shared doctrine does not replace specialist facts or silently ratify proposals.
 ## Current portfolio authority
@@ -34,7 +34,7 @@
 
 - [Profile quality and assurance review](QUALITY-AND-ASSURANCE-2026-12-03.md) — dated findings on identity copy, repository discovery, readability and maintenance.
 - [AI-assisted development guidance](../AI-ASSISTED-DEVELOPMENT.md) — human accountability and safe AI-assisted changes.
-- [Portfolio-wide documentation and assurance standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared documentation, evidence, navigation, review and publication requirements.
+- [Portfolio-wide documentation and assurance standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared documentation, evidence, navigation, review and publication requirements.
 
 ## Ownership and authority
 
@@ -42,22 +42,22 @@ The current portfolio inventory contains eight repositories owned by `donfelohke
 
 1. [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) — public website.
 2. [donfelohke](https://github.com/donfelohke/donfelohke) — founder profile.
-3. [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — loc-care enterprise.
-4. [WARENA](https://github.com/donfelohke/WARENA) — engineering and infrastructure.
-5. [Genje](https://github.com/donfelohke/Genje) — creative practice.
-6. [Ikai](https://github.com/donfelohke/Ikai) — reflective-computing research.
-7. [feloh-corpus](https://github.com/donfelohke/feloh-corpus) — shared governance and knowledge.
+3. [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — loc-care enterprise.
+4. [WARENA](https://github.com/donfelohke/WARENA-Digital) — engineering and infrastructure.
+5. [Genje](https://github.com/donfelohke/GENJE-Digital-Natives) — creative practice.
+6. [Ikai](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research.
+7. [feloh-corpus](https://github.com/donfelohke/Black-Afrika) — shared governance and knowledge.
 8. [Gallery](https://github.com/donfelohke/Gallery) — asset rights and publication governance.
 
-The two Guile projects under `engstrand-config` are external technical references, not owned portfolio repositories. Historical ten-repository descriptions are archival and must not be used as current ownership evidence. See the [ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
+The two Guile projects under `engstrand-config` are external technical references, not owned portfolio repositories. Historical ten-repository descriptions are archival and must not be used as current ownership evidence. See the [ownership and dependency audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
 
 ## Authority map
 
-- Shared identity, terminology, governance and cross-project navigation: [FELOH Corpus](https://github.com/donfelohke/feloh-corpus).
-- Business facts and transactions: [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — **ONLY NAKEBUSEN TRANSACTS**.
-- Technical implementation: [WARENA](https://github.com/donfelohke/WARENA).
-- Reflective-computing research: [IKAI](https://github.com/donfelohke/Ikai).
-- Creative and embodied practice: [GENJE](https://github.com/donfelohke/Genje).
+- Shared identity, terminology, governance and cross-project navigation: [FELOH Corpus](https://github.com/donfelohke/Black-Afrika).
+- Business facts and transactions: [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — **ONLY NAKEBUSEN TRANSACTS**.
+- Technical implementation: [WARENA](https://github.com/donfelohke/WARENA-Digital).
+- Reflective-computing research: [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing).
+- Creative and embodied practice: [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives).
 - Asset rights and release approvals: [Gallery](https://github.com/donfelohke/Gallery).
 
 Do not copy specialist facts into the profile without checking their current owning source. A public profile link does not imply that a project is released, deployed or commercially available.
@@ -65,18 +65,18 @@ Do not copy specialist facts into the profile without checking their current own
 
 ## Portfolio research reconciliation · 24 December 2026
 
-- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — shared evidence update, eight-repository authority map, current PR inventory and dependency-ordered integration gates. Use this register for the current cross-project research and integration snapshot. Profile claims must remain consistent with specialist ownership and must not imply that a research programme is a released product or deployed service.
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — shared evidence update, eight-repository authority map, current PR inventory and dependency-ordered integration gates. Use this register for the current cross-project research and integration snapshot. Profile claims must remain consistent with specialist ownership and must not imply that a research programme is a released product or deployed service.
 
 ## FELOH master architecture baseline · 26 December 2026
 
-- [FELOH 347-Question Architecture Consolidation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — shared discovery baseline for FELOH identity and domain boundaries, research scope, technical foundations, sovereignty, evidence, ethics, rights and the GitHub transformation sequence. This is a working architecture and discovery consolidation, not a ratified charter or proof of implementation. Each repository remains authoritative for its specialist work.
+- [FELOH 347-Question Architecture Consolidation](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — shared discovery baseline for FELOH identity and domain boundaries, research scope, technical foundations, sovereignty, evidence, ethics, rights and the GitHub transformation sequence. This is a working architecture and discovery consolidation, not a ratified charter or proof of implementation. Each repository remains authoritative for its specialist work.
 
 ## Africa research highlights · 27 December 2026
 
-- [African Union Institutional Capacity](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/AFRICAN-UNION-INSTITUTIONAL-CAPACITY-KNOWLEDGE-FINANCING-YOUTH-INDUSTRIALISATION-2026-12-26.md) — research financing, youth-organisation capacity, intellectual cooperation and productive transformation.
-- [Africa and the Future International Order](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/AFRICA-AND-THE-INTERNATIONAL-ORDER-UN-PARTNERSHIP-REPRESENTATION-SOVEREIGNTY-2026-12-26.md) — African representation, UN reform, peace-support financing and development partnerships.
-- [Johannesburg Declaration and AU–REC Governance](https://github.com/donfelohke/feloh-corpus/blob/main/docs/JOHANNESBURG-DECLARATION-AND-AU-RECS-GOVERNANCE-RESEARCH-2026-12-24.md) — source-bounded symposium record with explicit primary-document gap.
-- [East Africa Country Evidence](https://github.com/donfelohke/feloh-corpus/blob/main/docs/world-africa-today/AFRICA-2026-EAST-AFRICA-COUNTRY-EVIDENCE-2026-12-24.md) — initial Kenya/Uganda evidence batch.
-- [D-60 Epistemic Sovereignty](https://github.com/donfelohke/feloh-corpus/blob/main/docs/EPISTEMIC-SOVEREIGNTY-COLONIAL-KNOWLEDGE-HIERARCHIES-AFRICAN-INTELLECTUAL-TRADITIONS-2026-12-25.md) — African intellectual traditions, knowledge governance and community authority.
+- [African Union Institutional Capacity](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/AFRICAN-UNION-INSTITUTIONAL-CAPACITY-KNOWLEDGE-FINANCING-YOUTH-INDUSTRIALISATION-2026-12-26.md) — research financing, youth-organisation capacity, intellectual cooperation and productive transformation.
+- [Africa and the Future International Order](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/AFRICA-AND-THE-INTERNATIONAL-ORDER-UN-PARTNERSHIP-REPRESENTATION-SOVEREIGNTY-2026-12-26.md) — African representation, UN reform, peace-support financing and development partnerships.
+- [Johannesburg Declaration and AU–REC Governance](https://github.com/donfelohke/Black-Afrika/blob/main/docs/JOHANNESBURG-DECLARATION-AND-AU-RECS-GOVERNANCE-RESEARCH-2026-12-24.md) — source-bounded symposium record with explicit primary-document gap.
+- [East Africa Country Evidence](https://github.com/donfelohke/Black-Afrika/blob/main/docs/world-africa-today/AFRICA-2026-EAST-AFRICA-COUNTRY-EVIDENCE-2026-12-24.md) — initial Kenya/Uganda evidence batch.
+- [D-60 Epistemic Sovereignty](https://github.com/donfelohke/Black-Afrika/blob/main/docs/EPISTEMIC-SOVEREIGNTY-COLONIAL-KNOWLEDGE-HIERARCHIES-AFRICAN-INTELLECTUAL-TRADITIONS-2026-12-25.md) — African intellectual traditions, knowledge governance and community authority.
 
 These are research records, not claims of completed continental implementation, policy adoption or community consultation.
