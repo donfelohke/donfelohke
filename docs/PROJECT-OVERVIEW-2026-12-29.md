@@ -1,0 +1,43 @@
+# F3L0H — Founder Profile and Portfolio Guide
+
+**Identity:** F3L0H · @donfelohke · #HisGenjeness  
+**Role:** Founder identity, authorship and portfolio orientation.
+
+## Purpose
+This repository introduces the founder and connects the work across loc-care enterprise, systems engineering, reflective-computing research and creative practice. It is not a separate business or substitute for specialist project records.
+
+**Founder · CTO · Loctician · Creative Technologist**
+
+- **GRACE — NAKEBUSEN:** considered loc care, craft, heritage and enterprise.
+- **GRIT — WARENA:** libre-first systems engineering, GNU/Linux, reproducibility and infrastructure.
+- **GLORY — GENJE / GENJENESS:** Genge-rooted creative expression through code, sound, movement and experience.
+- **IKAI:** reflective-computing research.
+- **FELOH Corpus / Black-Afrika:** shared research, terminology and governance.
+- **Gallery:** creative-asset provenance and publication permission.
+
+## What belongs here
+Founder biography; curated portfolio; audience routing; source-linked case studies; accurate maturity labels; professional contact context. Specialist facts must be linked to their owning repositories rather than copied without verification.
+
+## Audience routes
+- Loc-care clients: [NAKEBUSEN public platform](https://donfelohke.github.io/)
+- Engineering collaborators: [WARENA](https://github.com/donfelohke/WARENA-Digital)
+- Creative collaborators: [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives)
+- Research readers: [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) and [FELOH Corpus](https://github.com/donfelohke/Black-Afrika)
+- Asset and publication reviewers: [Gallery](https://github.com/donfelohke/Gallery)
+
+## Evidence and maturity
+Label each portfolio item accurately: RESEARCH, PROPOSED, IMPLEMENTED, TESTED, VALIDATED, DEPLOYED or RELEASED, as applicable. Link to source, tests and deployment evidence. A commit does not prove runtime behaviour or deployment.
+
+## Boundaries
+**ONLY NAKEBUSEN TRANSACTS commercially.** WARENA engineering is not automatically a product; IKAI research is not a released device; GENJE work retains creative authorship; FELOH Corpus governs shared records; Gallery governs asset approvals.
+
+## Editorial standard
+Apply SHOW, DON'T TELL · PROVE, DON'T PROMISE · MAKE THE NEXT STEP CLEAR. Material claims should state outcome, mechanism, evidence, boundary and next action. Avoid inflated maturity, invented testimonials and unsupported cultural assertions.
+
+## Maintenance
+Review links and project status against specialist sources before material profile updates. Preserve dated records as history without allowing older snapshots to override current evidence.
+
+## Canonical references
+- [Canonical dictionary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md)
+- [Portfolio integration architecture](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-INTEGRATION-ARCHITECTURE-2026-12-29.md)
+- [SHOW, DON'T TELL system](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md)
