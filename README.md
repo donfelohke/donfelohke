@@ -7,7 +7,7 @@
 **NAKEBUSEN · WARENA POWERED**  
 **GENJE ZA WARENA**
 
-I build and practise across loc care, GNU/Linux and libre systems engineering, reflective-computing research, and Genge-rooted digital arts. The work connects physical craft, sovereign technology and creative expression without collapsing their distinct purposes.
+I am a founder, CTO, loctician and creative technologist working across **NAKEBUSEN — The Black Pearl**, **WARENA**, **GENJE** and **IKAI**. From considered loc care in Eldoret to reproducible GNU/Linux systems, mirror-computing research and Genge-rooted digital arts, the work connects craft, engineering and expression while keeping each practice accountable to its own purpose.
 
 **SHOW, DON'T TELL.** Explore the work, inspect the source, test the claims.
 
@@ -77,6 +77,10 @@ These are inspectable records, not a claim that every research programme is a sh
 
 </details>
 
+## Research orientation
+
+My long-horizon research and documentation programme examines Afrika's peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems and contributions to humanity—from human origins through contemporary realities toward humanity's multiplanetary and cosmic future. It is organised through **BEFORE AFRICA · AFRICA TODAY · BECOMING AFRICA** and guided by **HARAMBEE · #NotYetUhuru**. This is an ongoing, evidence-led programme, not a claim of completed research. See the [FELOH public persona, practice and research statement](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PUBLIC-PERSONA-AND-RESEARCH-STATEMENT-2026-12-29.md).
+
 ## How I work
 
 - **Freedom:** libre-first, local-first, reproducible and interoperable; avoid unnecessary lock-in.
@@ -124,11 +128,10 @@ Repository documentation distinguishes upstream work, local changes, research, i
 - [Current portfolio review](docs/PORTFOLIO-REVIEW-2026-12-21.md) — dated inventory, alignment findings and release gates.
 - [Documentation index](docs/README.md) — profile governance, research and maintenance.
 - [SHOW, DON'T TELL application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) — portfolio voice, evidence and maturity rules.
-- [GitHub ecosystem reconciliation · 29 December 2026](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-GITHUB-ECOSYSTEM-RECONCILIATION-2026-12-29.md) — eight-repository inventory, committed README/application alignment and explicit verification boundaries.
 - [Canonical identity record](FELOH-CANONICAL-IDENTITY-2026-11-27.md) — authored identity and terminology.
 - [Quality and assurance review](docs/QUALITY-AND-ASSURANCE-2026-12-03.md) — dated quality baseline.
-- [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — active shared editorial baseline.
-- [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) — practical production guidance; owner-approved working standard; see the consolidated system in FELOH Corpus.
+- [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md) — active shared editorial baseline.
+- [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md) — practical production guidance; owner-approved working standard; see the consolidated system in FELOH Corpus.
 - [Public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) — customer journey and portfolio presentation.
 
 ## Connect
@@ -155,3 +158,20 @@ This profile is the public orientation layer—not a substitute for specialist r
 - [Documentation index](docs/README.md)
 
 **Outcome → mechanism → evidence → boundary → next action.**
+
+
+## Communication and production standard
+
+**SHOW, DON'T TELL. PROVE, DON'T PROMISE. MAKE THE NEXT STEP CLEAR.**
+
+This profile applies six connected disciplines: **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY**. Technical communication, UX microcopy and research communication support all six. Every material narrative follows **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION**.
+
+- [FELOH SHOW, DON'T TELL system](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md) — shared production standard.
+- [Portfolio integration architecture](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-INTEGRATION-ARCHITECTURE-2026-12-29.md) — repository roles, audience routing and source-of-truth boundaries.
+- [Profile-specific application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) — project selection, identity, evidence and audience routing.
+
+The profile is an orientation layer, not the authority for specialist facts. NAKEBUSEN owns customer services and transactions; WARENA owns engineering evidence; IKAI owns research evidence; GENJE owns creative authorship; FELOH Corpus owns shared doctrine; Gallery owns asset governance. **ONLY NAKEBUSEN TRANSACTS.**
+
+## Shared communication and copy research
+
+The cross-project source library and method are maintained in the [FELOH Copy Research Master Bibliography](https://github.com/donfelohke/Black-Afrika/blob/9be8c3bb6064761247d45154b88652ed540436f8/research/FELOH-COPY-RESEARCH-MASTER-BIBLIOGRAPHY-2026-12-29.md). **Research focus for this repository:** Founder BRANDCOPY and WEBCOPY research: documented authorship, public positioning, portfolio evidence, professional identity and source-linked work. Copy research informs BRANDCOPY, DESIGNCOPY, TECHCOPY, WEBCOPY, ADCOPY and CREATIVE COPY; Researchcopy is the cross-cutting evidence discipline. This repository remains authoritative for its own project facts, source evidence, operations and release status.
