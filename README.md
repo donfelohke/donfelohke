@@ -130,8 +130,8 @@ Repository documentation distinguishes upstream work, local changes, research, i
 - [SHOW, DON'T TELL application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) — portfolio voice, evidence and maturity rules.
 - [Canonical identity record](FELOH-CANONICAL-IDENTITY-2026-11-27.md) — authored identity and terminology.
 - [Quality and assurance review](docs/QUALITY-AND-ASSURANCE-2026-12-03.md) — dated quality baseline.
-- [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md) — active shared editorial baseline.
-- [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md) — practical production guidance; owner-approved working standard; see the consolidated system in FELOH Corpus.
+- [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) — active shared editorial baseline.
+- [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) — practical production guidance; owner-approved working standard; see the consolidated system in FELOH Corpus.
 - [Public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) — customer journey and portfolio presentation.
 
 ## Connect
@@ -166,7 +166,7 @@ This profile is the public orientation layer—not a substitute for specialist r
 
 This profile applies six connected disciplines: **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY**. Technical communication, UX microcopy and research communication support all six. Every material narrative follows **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION**.
 
-- [FELOH SHOW, DON'T TELL system](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md) — shared production standard.
+- [FELOH SHOW, DON'T TELL system](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) — shared production standard.
 - [Portfolio integration architecture](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-INTEGRATION-ARCHITECTURE-2026-12-29.md) — repository roles, audience routing and source-of-truth boundaries.
 - [Profile-specific application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) — project selection, identity, evidence and audience routing.
 
