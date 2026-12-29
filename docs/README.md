@@ -91,3 +91,12 @@ Do not copy specialist facts into the profile without checking their current own
 - [D-60 Epistemic Sovereignty](https://github.com/donfelohke/Black-Afrika/blob/main/docs/EPISTEMIC-SOVEREIGNTY-COLONIAL-KNOWLEDGE-HIERARCHIES-AFRICAN-INTELLECTUAL-TRADITIONS-2026-12-25.md) — African intellectual traditions, knowledge governance and community authority.
 
 These are research records, not claims of completed continental implementation, policy adoption or community consultation.
+
+## Canonical repository identity and public description
+
+**Repository:** `donfelohke/donfelohke`  
+**Public identity:** F3L0H — founder profile and authorship record. This repository presents the founder and routes visitors to the specialist practices; it is not a separate practice or transaction destination.  
+**Canonical public platform:** https://donfelohke.github.io/  
+**Cross-repository authority:** [FELOH Canonical Dictionary and Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md).
+
+This identity block is the current public-facing description for this repository. Older dated planning and audit documents remain historical records; they must not be treated as alternate current names, descriptions or repository roles.
