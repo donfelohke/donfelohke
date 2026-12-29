@@ -1,5 +1,15 @@
 # F3L0H 🇰🇪
 
+
+<!-- Canonical repository identity -->
+**Canonical repository:** `donfelohke/donfelohke`  
+**Project identity:** F3L0H  
+**Repository function:** Founder profile and portfolio orientation  
+**Identity boundary:** The profile repository; it is not a separate practice or commercial destination.
+<!-- End canonical repository identity -->
+
+Cross-repository naming and link authority: [Canonical Repository Identity & Reference Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md).
+
 **Founder · CTO · Loctician · Creative Technologist**  
 **@donfelohke · #HisGenjeness**
 
@@ -23,14 +33,14 @@ I am a founder, CTO, loctician and creative technologist working across **NAKEBU
 
 | Expression | Practice | What the work contains |
 |---|---|---|
-| **GRACE** | [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | Loc care, craft, heritage and enterprise. Current operating base: Eldoret, Kenya. |
-| **GRIT** | [WARENA](https://github.com/donfelohke/WARENA-Digital) | GNU/Linux and interoperable systems engineering, infrastructure, reproducibility and user control. |
-| **GLORY** | [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) | Genge-rooted sound, Benga research, livecoding, choreography, movement and performance. |
+| **GRACE** | [`NAKEBUSEN-The-Black-Pearl`](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | Loc care, craft, heritage and enterprise. Current operating base: Eldoret, Kenya. |
+| **GRIT** | [`WARENA-Digital`](https://github.com/donfelohke/WARENA-Digital) | GNU/Linux and interoperable systems engineering, infrastructure, reproducibility and user control. |
+| **GLORY** | [`GENJE-Digital-Natives`](https://github.com/donfelohke/GENJE-Digital-Natives) | Genge-rooted sound, Benga research, livecoding, choreography, movement and performance. |
 
 Supporting repositories:
 
-- [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research; work in progress, not a released product.
-- [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared terminology, evidence, provenance, governance and cross-project navigation.
+- [`IKAI-Reflective-Computing`](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research; work in progress, not a released product.
+- [`Black-Afrika` — FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared terminology, evidence, provenance, governance and cross-project navigation.
 - [Gallery](https://github.com/donfelohke/Gallery) — asset rights, consent, attribution and publication approval.
 
 **FELOH is the human founder, author and decision-maker.** The practices have distinct purposes and authorities. **ONLY NAKEBUSEN TRANSACTS commercially.**
@@ -179,3 +189,8 @@ The cross-project source library and method are maintained in the [FELOH Copy Re
 ## Portfolio documentation reconciliation
 
 The shared eight-repository documentation audit, canonical ownership boundaries, open verification work and completion criteria are tracked in the [FELOH Portfolio Documentation Reconciliation · 29 December 2026](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-DOCUMENTATION-RECONCILIATION-2026-12-29.md). This is a coordination record, not a replacement for this repository's specialist documentation or a claim that all audit work is complete.
+
+
+## Live portfolio reconciliation · 29 December 2026
+
+The current eight-repository inventory, source-level website inspection, confirmed release gaps and remaining cross-project acceptance work are recorded in the [FELOH Portfolio Reconciliation — Live Checkpoint](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-RECONCILIATION-LIVE-CHECKPOINT-2026-12-29.md). This is a partially verified checkpoint, not a completion certificate. Specialist repositories remain authoritative for their own facts and evidence. **ONLY NAKEBUSEN TRANSACTS COMMERCIALLY.**
