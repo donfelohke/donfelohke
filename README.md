@@ -40,7 +40,7 @@ I am a founder, CTO, loctician and creative technologist working across **NAKEBU
 Supporting repositories:
 
 - [`IKAI-Reflective-Computing`](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research; work in progress, not a released product.
-- [`Black-Afrika` — FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared terminology, evidence, provenance, governance and cross-project navigation.
+- [`Black-Afrika` — FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — research, recovery and documentation of Afrika’s peoples, histories, cultures and knowledge systems; also maintains shared terminology, evidence, provenance, governance and cross-project navigation.
 - [Gallery](https://github.com/donfelohke/Gallery) — asset rights, consent, attribution and publication approval.
 
 **FELOH is the human founder, author and decision-maker.** The practices have distinct purposes and authorities. **ONLY NAKEBUSEN TRANSACTS commercially.**
