@@ -35,9 +35,9 @@ The following eight repositories were visible under the `donfelohke` owner accou
 | [donfelohke](https://github.com/donfelohke/donfelohke) | GitHub profile README and portfolio index | Profile narrative and routing |
 | [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | Commercial loc-care practice | Current operating base: Eldoret, Kenya |
 | [WARENA](https://github.com/donfelohke/WARENA-Digital) | Engineering and infrastructure practice | Research, qualification plans and implementation only where evidenced |
-| [Genje](https://github.com/donfelohke/GENJE-Digital-Natives) | Creative practice | Authored creative practice and technical research; do not invent released works |
-| [Ikai](https://github.com/donfelohke/IKAI-Reflective-Computing) | Reflective-computing research | RESEARCH / WORK IN PROGRESS; not a released product |
-| [feloh-corpus](https://github.com/donfelohke/Black-Afrika) | Shared governance and knowledge corpus | Source of record for cross-project definitions and evidence |
+| [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) | Creative practice | Authored creative practice and technical research; do not invent released works |
+| [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) | Reflective-computing research | RESEARCH / WORK IN PROGRESS; not a released product |
+| [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) | Shared governance and knowledge corpus | Source of record for cross-project definitions and evidence |
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset governance | Initialized governance workflow; publication requires explicit approval |
 
 ### External engineering references
@@ -144,7 +144,7 @@ These references inform design decisions; they do not override the user's brand 
 
 The cross-repository editorial authority is the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). It applies **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL** without collapsing the practices into one generic agency voice. Each public section must provide a distinctive signal, a plain explanation, inspectable proof, a real action and any necessary boundary.
 
-The [website page-by-page editorial blueprint](https://github.com/donfelohke/donfelohke.github.io/pull/353) governs the NAKEBUSEN-first conversion path and the subsequent founder portfolio journey. Specialist repositories remain authoritative for their own claims and evidence. Keep project maturity explicit; never treat repository presence, a merged pull request or passing CI as proof of a deployed product or real-world outcome.
+The current implementation authority is the [homepage designcopy conversion record](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/DESIGNCOPY-CONVERSION-PASS-2026-12-29.md) and the [multi-page experience implementation record](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/MULTI-PAGE-EXPERIENCE-IMPLEMENTATION-2026-12-29.md). Earlier page-by-page planning PRs remain historical provenance, not the current implementation specification. Specialist repositories remain authoritative for their own claims and evidence. Keep project maturity explicit; never treat repository presence, a merged pull request or passing CI as proof of a deployed product or real-world outcome.
 
 ### Practice-specific presentation
 
