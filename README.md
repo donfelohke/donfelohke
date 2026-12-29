@@ -57,21 +57,28 @@ I am a founder, CTO, loctician and creative technologist working across **NAKEBU
 
 [**FELOH Research Atlas**](https://donfelohke.github.io/research.html) — dedicated source-linked entry to **BEFORE AFRICA · AFRICA TODAY · BECOMING AFRICA**. A research index, not a claim that every programme is complete.
 
-## The practices
+## FELOH identity and domains
 
-| Expression | Practice | What the work contains |
+FELOH is an independently authored, African-centred body of work connecting research, engineering, creative practice, productive enterprise, cultural knowledge and sovereign infrastructure.
+
+| Identity | Responsibility | Source |
 |---|---|---|
-| **GRACE** | [`NAKEBUSEN-The-Black-Pearl`](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | Loc care, craft, heritage and enterprise. Current operating base: Eldoret, Kenya. |
-| **GRIT** | [`WARENA-Digital`](https://github.com/donfelohke/WARENA-Digital) | GNU/Linux and interoperable systems engineering, infrastructure, reproducibility and user control. |
-| **GLORY** | [`GENJE-Digital-Natives`](https://github.com/donfelohke/GENJE-Digital-Natives) | Genge-rooted sound, Benga research, livecoding, choreography, movement and performance. |
+| **FELOH** | Human authorship, research direction, intellectual synthesis and cross-project governance | [Founder profile](https://github.com/donfelohke) · [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) |
+| **WARENA** | Systems engineering, computing, infrastructure and reproducible technical capability | [WARENA-Digital](https://github.com/donfelohke/WARENA-Digital) |
+| **GENJE ZA WARENA** | Independent creative, computational and embodied practice across code, sound, movement and experience | [GENJE-Digital-Natives](https://github.com/donfelohke/GENJE-Digital-Natives) |
+| **NAKEBUSEN — The Black Pearl** | Loc-care enterprise, customer relationships and the sole commercial transaction authority | [NAKEBUSEN-The-Black-Pearl](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) |
+| **IKAI** | Reflective-computing, computational-mirror and human-centred interface research | [IKAI-Reflective-Computing](https://github.com/donfelohke/IKAI-Reflective-Computing) |
 
-Supporting repositories:
+**Operating relationship:** WARENA enables. GENJE embodies. NAKEBUSEN grounds. FELOH generates. IKAI reflects.
 
-- [`IKAI-Reflective-Computing`](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research; work in progress, not a released product.
-- [`Black-Afrika` — FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — research, recovery and documentation of Afrika’s peoples, histories, cultures and knowledge systems; also maintains shared terminology, evidence, provenance, governance and cross-project navigation.
-- [Gallery](https://github.com/donfelohke/Gallery) — asset rights, consent, attribution and publication approval.
+**GRACE = NAKEBUSEN · GRIT = WARENA · GLORY = GENJE** remains the triadic expression of the three core practices; it is not the full FELOH domain inventory.
 
-**FELOH is the human founder, author and decision-maker.** The practices have distinct purposes and authorities. **ONLY NAKEBUSEN TRANSACTS commercially.**
+**Supporting repositories and public surfaces**
+- [Black-Afrika / FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — Afrika-focused research, recovery and documentation, plus shared identity, terminology, evidence, provenance and governance.
+- [Gallery](https://github.com/donfelohke/Gallery) — asset provenance, rights, consent, attribution and publication approval.
+- [FELOH Public Platform](https://donfelohke.github.io/) — public front door and audience routing.
+
+**ONLY NAKEBUSEN TRANSACTS commercially.** Independent creative and research work retains its own authorship and authority. AI suggests; the human decides.
 
 ## Selected work · source-linked
 
