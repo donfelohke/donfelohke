@@ -79,7 +79,7 @@ These are inspectable records, not a claim that every research programme is a sh
 
 ## Research orientation
 
-My long-horizon research and documentation programme examines Afrika's peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems and contributions to humanity—from human origins through contemporary realities toward humanity's multiplanetary and cosmic future. It is organised through **BEFORE AFRICA · AFRICA TODAY · BECOMING AFRICA** and guided by **HARAMBEE · #NotYetUhuru**. This is an ongoing, evidence-led programme, not a claim of completed research. See the [FELOH public persona, practice and research statement](https://github.com/donfelohke/Black-Afrika/blob/work/show-dont-tell-2026-12-29-r2/docs/FELOH-PUBLIC-PERSONA-AND-RESEARCH-STATEMENT-2026-12-29.md).
+My long-horizon research and documentation programme examines Afrika's peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems and contributions to humanity—from human origins through contemporary realities toward humanity's multiplanetary and cosmic future. It is organised through **BEFORE AFRICA · AFRICA TODAY · BECOMING AFRICA** and guided by **HARAMBEE · #NotYetUhuru**. This is an ongoing, evidence-led programme, not a claim of completed research. See the [FELOH public persona, practice and research statement](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PUBLIC-PERSONA-AND-RESEARCH-STATEMENT-2026-12-29.md).
 
 ## How I work
 
