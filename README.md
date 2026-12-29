@@ -199,3 +199,8 @@ The current eight-repository inventory, source-level website inspection, confirm
 ## Shared copy, design and technical authority
 
 Apply the [FELOH Ecosystem Copy, Design & Technical Alignment · 29 December 2026](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-ECOSYSTEM-COPY-DESIGN-AND-TECHNICAL-ALIGNMENT-2026-12-29.md) for cross-project identity, brandcopy, designcopy, techcopy, webcopy, adcopy, creative copy, website presentation and ownership boundaries. This shared standard does not replace this repository's specialist facts, evidence, implementation or release authority.
+
+
+## Public website direction
+
+The [Final FELOH Public Website Proposal](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FINAL-FELOH-WEBPAGE-PROPOSAL-2026-12-29.md) sets the seven-page public experience and the relationship between NAKEBUSEN customer conversion and wider portfolio discovery. The website is the presentation layer; specialist repositories remain authoritative for their own facts and evidence.
