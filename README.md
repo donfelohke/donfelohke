@@ -33,14 +33,14 @@ I am a founder, CTO, loctician and creative technologist working across **NAKEBU
 
 | Expression | Practice | What the work contains |
 |---|---|---|
-| **GRACE** | [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | Loc care, craft, heritage and enterprise. Current operating base: Eldoret, Kenya. |
-| **GRIT** | [WARENA](https://github.com/donfelohke/WARENA-Digital) | GNU/Linux and interoperable systems engineering, infrastructure, reproducibility and user control. |
-| **GLORY** | [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) | Genge-rooted sound, Benga research, livecoding, choreography, movement and performance. |
+| **GRACE** | [`NAKEBUSEN-The-Black-Pearl`](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | Loc care, craft, heritage and enterprise. Current operating base: Eldoret, Kenya. |
+| **GRIT** | [`WARENA-Digital`](https://github.com/donfelohke/WARENA-Digital) | GNU/Linux and interoperable systems engineering, infrastructure, reproducibility and user control. |
+| **GLORY** | [`GENJE-Digital-Natives`](https://github.com/donfelohke/GENJE-Digital-Natives) | Genge-rooted sound, Benga research, livecoding, choreography, movement and performance. |
 
 Supporting repositories:
 
-- [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research; work in progress, not a released product.
-- [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared terminology, evidence, provenance, governance and cross-project navigation.
+- [`IKAI-Reflective-Computing`](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research; work in progress, not a released product.
+- [`Black-Afrika` — FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared terminology, evidence, provenance, governance and cross-project navigation.
 - [Gallery](https://github.com/donfelohke/Gallery) — asset rights, consent, attribution and publication approval.
 
 **FELOH is the human founder, author and decision-maker.** The practices have distinct purposes and authorities. **ONLY NAKEBUSEN TRANSACTS commercially.**
