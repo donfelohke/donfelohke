@@ -28,7 +28,7 @@ Use direct canonical repository links, descriptive link labels, compact sections
 
 Describe actual engineering and cite source records. Separate upstream projects, personal contributions, local adaptations, research and implementation. Distinguish IMPLEMENTED, TESTED, VALIDATED, DEPLOYED, RESEARCH, PROPOSED and UNKNOWN. A commit is not deployment; a public repository is not proof of a released product.
 
-## Creativecopy
+## Creative Copy
 
 Present GENJE through actual creative practice and research: Genge-rooted sound, livecoding, music, choreography, movement notation and generative audiovisual work. Preserve authorship, cultural context, collaborators, rights and provenance. Do not imply GENJE is a WARENA product.
 
