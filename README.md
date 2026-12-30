@@ -283,3 +283,7 @@ Use this repository's [local FELOH Canonical Dictionary & Metadata Vocabulary](d
 **Cross-repository authority:** [FELOH Canonical Dictionary and Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md).
 
 This identity block is the current public-facing description for this repository. Older dated planning and audit documents remain historical records; they must not be treated as alternate current names, descriptions or repository roles.
+
+## Subject design and knowledge progression
+
+The profile routes substantive subjects to their specialist authorities. See [local applicability pointer](docs/SUBJECT-DESIGN-POINTER-2026-12-30.md) and the [canonical FELOH subject-design standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md). This profile is not itself a curriculum or operational source of truth.
