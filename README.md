@@ -7,6 +7,11 @@
 **Repository function:** Founder profile and portfolio orientation  
 **Identity boundary:** The profile repository; it is not a separate practice or commercial destination.
 <!-- End canonical repository identity -->
+
+## Research and intellectual work
+
+The [African Spiritual & Intellectual Inheritance Programme](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-spiritual-intellectual-inheritance/README.md) is a FELOH Corpus research and learning programme under Black-Afrika. It examines African spiritual traditions, ancient wisdom, indigenous cosmologies, African Christianity and Islam, sages and thinkers, and the relationship between knowledge and civilisation. The programme's architecture and working curriculum are public; pilot courses remain specifications pending source verification, specialist/community review and learner testing. This profile links to the programme but does not replace its research authority or claim a personal religious office or scholarly credential.
+
  
 **Current shared authority:** [FELOH Canonical Authority & Supersession Register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-AUTHORITY-REGISTER-2026-12-30.md) · [Licensing & Rights Matrix](https://github.com/donfelohke/Black-Afrika/blob/main/docs/LICENSING-AND-RIGHTS-MATRIX.md). This specialist repository remains authoritative for its own domain facts and implementation records.
 
