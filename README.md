@@ -287,3 +287,8 @@ This identity block is the current public-facing description for this repository
 ## Subject design and knowledge progression
 
 The profile routes substantive subjects to their specialist authorities. See [local applicability pointer](docs/SUBJECT-DESIGN-POINTER-2026-12-30.md) and the [canonical FELOH subject-design standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md). This profile is not itself a curriculum or operational source of truth.
+
+
+## African Knowledge & Civilisation
+
+The continental research and learning programme is maintained by [Black-Afrika](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/african-knowledge-and-civilisation). It covers African human origins, civilisations, peoples, languages, philosophy, ecology, political economy, governance, science, technology, culture, diaspora, contemporary societies and continental futures. The four-year-equivalent curriculum and research doctrine are linked at the canonical programme source. This profile is a navigation layer; it does not duplicate the curriculum or claim course delivery, accreditation or institutional partnership.
