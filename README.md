@@ -7,6 +7,9 @@
 **Repository function:** Founder profile and portfolio orientation  
 **Identity boundary:** The profile repository; it is not a separate practice or commercial destination.
 <!-- End canonical repository identity -->
+ 
+**Current shared authority:** [FELOH Canonical Authority & Supersession Register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-AUTHORITY-REGISTER-2026-12-30.md) · [Licensing & Rights Matrix](https://github.com/donfelohke/Black-Afrika/blob/main/docs/LICENSING-AND-RIGHTS-MATRIX.md). This specialist repository remains authoritative for its own domain facts and implementation records.
+
 
 ## Q347 canonical identity baseline · 26 December 2026
 
