@@ -129,3 +129,7 @@ These are research records, not claims of completed continental implementation, 
 **Cross-repository authority:** [FELOH Canonical Dictionary and Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md).
 
 This identity block is the current public-facing description for this repository. Older dated planning and audit documents remain historical records; they must not be treated as alternate current names, descriptions or repository roles.
+
+## Subject design and knowledge progression
+
+[Local applicability pointer](SUBJECT-DESIGN-POINTER-2026-12-30.md) · [Canonical FELOH standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md). Route subject-level content to the owning specialist repository; the profile remains an orientation surface.
