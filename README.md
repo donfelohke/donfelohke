@@ -292,3 +292,8 @@ The profile routes substantive subjects to their specialist authorities. See [lo
 ## African Knowledge & Civilisation
 
 The continental research and learning programme is maintained by [Black-Afrika](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/african-knowledge-and-civilisation). It covers African human origins, civilisations, peoples, languages, philosophy, ecology, political economy, governance, science, technology, culture, diaspora, contemporary societies and continental futures. The four-year-equivalent curriculum and research doctrine are linked at the canonical programme source. This profile is a navigation layer; it does not duplicate the curriculum or claim course delivery, accreditation or institutional partnership.
+
+
+## Timeless programme principle
+
+**TIMELESS IN KNOWLEDGE. CURRENT IN EVIDENCE. CONTINUOUS IN PRACTICE.** The [canonical programme](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/african-knowledge-and-civilisation) preserves enduring research foundations while dating and refreshing current evidence. This profile remains a discovery layer; the Black-Afrika repository owns the curriculum, source doctrine, version history and maintenance rules.
