@@ -297,3 +297,8 @@ The continental research and learning programme is maintained by [Black-Afrika](
 ## Timeless programme principle
 
 **TIMELESS IN KNOWLEDGE. CURRENT IN EVIDENCE. CONTINUOUS IN PRACTICE.** The [canonical programme](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/african-knowledge-and-civilisation) preserves enduring research foundations while dating and refreshing current evidence. This profile remains a discovery layer; the Black-Afrika repository owns the curriculum, source doctrine, version history and maintenance rules.
+
+
+## Kenya · Africa · World
+
+The [Kenya–Africa–World Research Programme](https://github.com/donfelohke/Black-Afrika/blob/main/docs/programmes/KENYA-AFRICA-WORLD-RESEARCH-PROGRAMME-2026-12-30.md) connects constitutional Kenya, the country's peoples and counties, bilateral and G2G diplomacy, Africa's institutions and regional integration, AU–G20 and Africa–CARICOM relations, and Africa's engagement with the wider world. Its [delivery baseline and tranche register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/KENYA-AFRICA-WORLD-DELIVERY-BASELINE-2026-12-30.md) distinguishes approved architecture from verified research outputs. Black-Afrika is the canonical research source; this profile is a discovery layer only.
