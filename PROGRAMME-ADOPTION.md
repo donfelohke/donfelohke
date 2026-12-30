@@ -21,3 +21,10 @@ This repository is the founder-profile and portfolio discovery surface. It intro
 Preserve the existing GPL-3.0 LICENSE for covered original material. Respect third-party and asset-specific rights. For code or workflow changes, use focused pull requests, semantic and accessible markup where applicable, reviewed dependencies, least-privilege automation and documented validation. Do not add trackers or unnecessary external dependencies.
 
 **Boundary:** This profile note is not evidence of a deployed energy, network, data or AI system.
+
+
+## Programme-wide alignment · 30 December 2026
+
+The profile points to the [authoritative programme and its registers](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/energy-data-self-determination). It must preserve the distinctions between research, engineering, experiments, creative work, asset governance and commercial practice.
+
+Public copy must not claim that a pilot, grid, battery system, cooperative network, data centre, Flower federation or nuclear project is deployed unless the relevant specialist record provides verifiable evidence. Link technical claims to WARENA or IKAI and policy/evidence claims to Black-Afrika. **ONLY NAKEBUSEN TRANSACTS commercially.**
