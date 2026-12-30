@@ -5,6 +5,7 @@ on:
     paths:
       - "README.md"
       - "README.org"
+      - "PROGRAMME-ADOPTION.md"
       - "*.org"
       - "docs/**"
       - "doc/**"
