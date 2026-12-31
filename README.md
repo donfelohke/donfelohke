@@ -1,5 +1,8 @@
 # F3L0H · @donfelohke · #HisGenjeness
 
+**Canonical repository:** `donfelohke/donfelohke`  
+**Function:** Founder profile and portfolio orientation
+
 **Founder · CTO · GNU/Linux systems practitioner · Loctician · Creative technologist**
 
 I am F3L0H. I build and connect work across loc-care craft, systems engineering, reflective-computing research and creative expression. I keep each practice accountable to its own purpose, evidence and authority.
